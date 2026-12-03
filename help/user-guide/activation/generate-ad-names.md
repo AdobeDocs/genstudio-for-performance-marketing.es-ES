@@ -2,9 +2,9 @@
 title: Generar nombres de anuncios
 description: Obtenga información sobre cómo configurar plantillas de nombres, generar nombres de anuncios coherentes y revisar o personalizar nombres antes de enviar anuncios a las plataformas de activación admitidas.
 role: User
-source-git-commit: 888a9509ed1c3705f67fbf541b38a49b7890ac7d
+source-git-commit: ebcabe360365478cdfcd52497049c2678c531810
 workflow-type: tm+mt
-source-wordcount: '1746'
+source-wordcount: '1872'
 ht-degree: 1%
 ---
 
@@ -36,11 +36,15 @@ Cree una plantilla a partir del archivo de convención de nombres existente y, a
 
 1. Abra el proyecto en el que desee utilizar la plantilla.
 1. Vaya a **[!UICONTROL Más]** > **[!UICONTROL Configuración]**.
-1. Seleccione **[!UICONTROL Configurar]** junto a **[!UICONTROL Plantilla de nombre de anuncio]**.
+1. Select **[!UICONTROL configurado]** junto a **[!UICONTROL Plantilla de nombre de anuncio]**.
 
    Si las plantillas ya existen, abre **[!UICONTROL Plantilla de nombre de anuncio]** y luego selecciona **[!UICONTROL Crear plantilla]**.
 
-1. Seleccione **[!UICONTROL Seleccionar archivo]** en el cuadro de diálogo **[!UICONTROL Cargar archivo]**.
+   En Configuración, **[!UICONTROL Configurar]** aparece junto a **[!UICONTROL Plantilla de nombre de anuncio]**:
+
+   ![Área de plantilla de nombre de anuncio en Configuración con un botón Configurar.](images/ad-naming-01-settings.png)
+
+1. Select **[!UICONTROL archivo Select]** en el cuadro de diálogo **[!UICONTROL Cargar archivo]**.
 1. Elija el archivo de Excel.
 
    También puede arrastrar el archivo al área de carga. Mientras aparece **[!UICONTROL Analizando la hoja de cálculo...]**, los campos y valores se asignan a la plantilla. Espere unos minutos para que finalice el análisis.
@@ -48,6 +52,10 @@ Cree una plantilla a partir del archivo de convención de nombres existente y, a
 1. Revise los campos, los valores permitidos y la **[!UICONTROL vista previa del nombre del anuncio]**.
 
    La vista previa utiliza valores de muestra, no los detalles de un anuncio específico.
+
+   El editor muestra la vista previa, el separador, los campos ordenados, las reglas y el selector de plataforma de la plantilla extraída:
+
+   ![Editor de plantillas de nombres con una vista previa de nombre de anuncio, separador de guiones bajos, 12 campos ordenados, reglas de plantilla, plataformas preferidas y controles Guardar y Cancelar.](images/ad-naming-04-template-editor.png)
 
 1. Seleccione **[!UICONTROL Guardar]**.
 
@@ -81,7 +89,9 @@ Edite una plantilla guardada para ajustar su nombre, campos, separador o reglas.
 
    Para el campo de texto libre `creativeVersion`, escriba esta regla de ejemplo: `Use the experience name as a starting value, with spaces removed.`
 
-1. Seleccione **[!UICONTROL Guardar]** en el cuadro de diálogo de campo.
+   ![Edite un cuadro de diálogo de campo con Tipo establecido en Texto libre, Nombre establecido en creativeVersion, la regla de ejemplo para utilizar el nombre de experiencia con espacios eliminados y un botón Guardar.](images/ad-naming-06-free-text-field.png)
+
+1. Select **[!UICONTROL Guardar]** en el cuadro de diálogo de campo.
 
    Repita la revisión de campos para cualquier otro campo que necesite cambios.
 
@@ -89,7 +99,7 @@ Edite una plantilla guardada para ajustar su nombre, campos, separador o reglas.
 
    Por ejemplo, escriba `Remove spaces from Product and Campaign values.`
 
-1. Seleccione **[!UICONTROL Guardar]** en la parte superior de la página.
+1. Select **[!UICONTROL Guardar]** al principio de la página.
 
 La vista previa refleja el orden de campos y el separador actualizados. Para comprobar los cambios guardados, vuelva a abrir la plantilla.
 
@@ -105,7 +115,7 @@ Los administradores de sistemas establecen la plantilla predeterminada para cada
 1. Vaya a **[!UICONTROL Más]** > **[!UICONTROL Configuración]** > **[!UICONTROL Plantilla de nombre de anuncio]**.
 1. Abra el menú de tres puntos junto a la plantilla.
 1. Seleccione **[!UICONTROL Editar]**.
-1. Seleccione una o más plataformas en **[!UICONTROL Plataformas preferidas]** en la parte inferior del editor.
+1. Select tiene una o más plataformas en **[!UICONTROL Plataformas preferidas]** en la parte inferior del editor.
 1. Seleccione **[!UICONTROL Guardar]**.
 
 Cada plataforma tiene una plantilla predeterminada por proyecto. Puede asignar la misma plantilla a varias plataformas.
@@ -133,11 +143,15 @@ Cuando crea una activación por primera vez, el nombre inicial de cada anuncio d
 1. Añada sus experiencias a una activación.
 1. Complete la configuración de la plataforma y toda la información necesaria, incluida la copia, call-to-action (CTA) y la dirección URL del sitio web.
 1. Compruebe que las experiencias tengan los metadatos necesarios para la convención de nomenclatura.
-1. Seleccione **[!UICONTROL Generar nombre de anuncio]** sobre la tabla de activación.
+1. Select **[!UICONTROL Generar nombre de anuncio]** sobre la tabla de activación.
 
    Espere a que **[!UICONTROL finalice la generación de nombres de anuncios]** antes de revisar los resultados.
 
 1. Revise la columna **[!UICONTROL Nombre del anuncio]**.
+
+   El ejemplo muestra **[!UICONTROL Generar nombre de anuncio]**, filas marcadas como **[!UICONTROL Listo para activar]** y **[!UICONTROL Enviar a plataformas]**. Los nombres de los anuncios mostrados se truncan.
+
+   ![Tabla de activación con cuatro anuncios de imágenes de Meta marcados como Listo para activar y Generar nombre de anuncio y Controles Enviar a plataformas.](images/ad-naming-11-ready-to-activate.png)
 
 La generación se aplica a todos los anuncios de plataformas con una plantilla asignada, excepto a los anuncios con [invalidaciones de nombres personalizados](#use-a-custom-ad-name). Los nombres no se generan automáticamente al abrir la tabla.
 
@@ -153,8 +167,8 @@ Para buscar nombres que necesiten correcciones, busque marcadores de posición r
 
 ![Tabla de activación con una advertencia de valores ausentes, marcadores de posición de mercado resaltados en la columna Nombre del anuncio y estados de atención necesarios.](images/ad-names-missing-values.png)
 
-1. Seleccione la fila del anuncio en la tabla de activación.
-1. Seleccione **[!UICONTROL Editar nombre del anuncio]**.
+1. Select la fila del anuncio en la tabla de activación.
+1. Select **[!UICONTROL Editar nombre del anuncio]**.
 1. Actualice los campos de texto o desplegables relevantes.
 1. Seleccione **[!UICONTROL Guardar]**.
 
@@ -166,8 +180,8 @@ Compruebe el nombre actualizado en relación con la convención.
 
 Los nombres de anuncios idénticos en la misma plataforma se marcan como posibles duplicados.
 
-1. Seleccione uno de los anuncios afectados.
-1. Seleccione **[!UICONTROL Editar nombre del anuncio]**.
+1. Select es uno de los anuncios afectados.
+1. Select **[!UICONTROL Editar nombre del anuncio]**.
 1. Cambie el nombre para que los dos nombres sean diferentes.
 1. Seleccione **[!UICONTROL Guardar]**.
 
@@ -177,8 +191,8 @@ La advertencia de posible duplicado se borra después de que los nombres se haya
 
 Utilice la edición masiva para aplicar una corrección compartida, conservando al mismo tiempo los valores que difieren entre anuncios.
 
-1. Seleccione los anuncios utilizando sus casillas de verificación de fila.
-1. Seleccione **[!UICONTROL Editar nombre del anuncio]** en la barra de herramientas de selección.
+1. Select agrega los anuncios utilizando sus casillas de verificación de fila.
+1. Select **[!UICONTROL Editar nombre de anuncio]** de la barra de herramientas de selección.
 1. Cambie solo los campos que necesiten el mismo valor en los anuncios seleccionados.
 
    **[!UICONTROL Valores mixtos]** significa que los anuncios seleccionados tienen actualmente valores diferentes para un campo. Deje ese campo intacto para conservar el valor de cada anuncio.
@@ -203,8 +217,8 @@ Por ejemplo, si se cambia solamente la persona de `OutdoorBeginners` a `Adventur
 
 Utilice una anulación para reemplazar todo el nombre generado con un nombre personalizado, en lugar de editar campos de plantilla individuales.
 
-1. Seleccione la fila del anuncio.
-1. Seleccione **[!UICONTROL Editar nombre del anuncio]**.
+1. Select la fila del anuncio.
+1. Select **[!UICONTROL Editar nombre del anuncio]**.
 1. Activar **[!UICONTROL Anular nombres de anuncios]**.
 1. Introduzca el nombre personalizado.
 1. Seleccione **[!UICONTROL Guardar]**.
@@ -220,7 +234,7 @@ Para volver a la nomenclatura basada en plantillas, siga estos pasos:
 1. Abra **[!UICONTROL Editar nombre del anuncio]** para el anuncio.
 1. Desactivar **[!UICONTROL Anular nombres de anuncios]**.
 1. Seleccione **[!UICONTROL Guardar]**.
-1. Seleccione **[!UICONTROL Generar nombre de anuncio]** sobre la tabla de activación.
+1. Select **[!UICONTROL Generar nombre de anuncio]** sobre la tabla de activación.
 
 Esta acción también regenera los nombres de otros anuncios de la tabla que tienen una plantilla asignada y no tienen sobrescritura de nombre personalizado.
 
@@ -228,13 +242,13 @@ Esta acción también regenera los nombres de otros anuncios de la tabla que tie
 
 Al editar una tabla de activación, aparece una advertencia si una plantilla que utiliza ha cambiado o se ha eliminado.
 
-Si la plantilla ha cambiado, revise la plantilla actualizada antes de volver a generar los nombres. Seleccione **[!UICONTROL Generar nombre de anuncio]** para aplicarlo.
+Si la plantilla ha cambiado, revise la plantilla actualizada antes de volver a generar los nombres. Select **[!UICONTROL Generar nombre de anuncio]** para aplicarlo.
 
 Si la plantilla se ha eliminado o necesita un reemplazo, siga estos pasos:
 
 1. Pida a un administrador del sistema que asigne una plantilla de reemplazo a la plataforma afectada en el mismo proyecto.
 1. Vuelva a la tabla de activación.
-1. Seleccione **[!UICONTROL Generar nombre de anuncio]**.
+1. Select **[!UICONTROL Generar nombre de anuncio]**.
 1. Revise los nombres actualizados.
 
 Los nombres con las sustituciones activadas permanecen inalterados durante la regeneración.
