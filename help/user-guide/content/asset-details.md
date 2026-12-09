@@ -45,9 +45,9 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '732'
+source-wordcount: '767'
 ht-degree: 1%
 ---
 # Detalles del recurso
@@ -55,6 +55,8 @@ ht-degree: 1%
 Adobe GenStudio for Performance Marketing almacena contenido aprobado con metadatos enriquecidos para facilitar la detección y el seguimiento del rendimiento.
 
 Cada recurso (incluidas experiencias y plantillas) tiene _detalles_ asociados (metadatos) que ayudan a identificar, rastrear, utilizar y aprender del rendimiento del contenido.
+
+Si el control de acceso basado en proyectos está habilitado, compruebe el [proyecto activo](/help/user-guide/work-with-projects.md) y su acceso al elemento antes de cambiar sus metadatos editables. La falta de contenido puede indicar un problema de acceso o de contexto del proyecto, en el que no faltan metadatos.
 
 **Para ver los detalles del recurso**:
 
@@ -102,7 +104,7 @@ Al [cargar un recurso](/help/user-guide/content/manage-assets.md#add-assets), pu
 
 1. Haga clic en **[!UICONTROL Editar detalles]** (lápiz) para editar metadatos de recursos, experiencias o plantillas.
 
-   Cuantos más detalles proporcione, más experimentará las sólidas capacidades de GenStudio for Performance Marketing. Seleccione uno o más detalles de la lista o introduzca uno nuevo cuando corresponda, por ejemplo, con palabras clave. Cada detalle que agregue aparecerá debajo de la lista. Haga clic **`x`** para eliminar un detalle.
+   Cuantos más detalles proporcione, más experimentará las sólidas capacidades de GenStudio for Performance Marketing. Select uno o más detalles de la lista o introduzca uno nuevo cuando corresponda, por ejemplo, con palabras clave. Cada detalle que agregue aparecerá debajo de la lista. Haga clic **`x`** para eliminar un detalle.
 
 ### Detalles de metadatos
 

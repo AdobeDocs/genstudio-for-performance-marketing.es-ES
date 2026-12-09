@@ -20,16 +20,17 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '950'
+source-wordcount: '960'
 ht-degree: 0%
 ---
 # Solicitar revisión y aprobación
 
 ¿Está listo para invitar a sus compañeros de trabajo a revisar un recurso o experiencia que haya creado? Puede invitar a las partes interesadas a que aporten comentarios sobre un borrador del contenido con el objetivo final de aprobarlo. Solo los aprobadores designados pueden aprobar el contenido, pero todos los revisores pueden agregar y acceder a los comentarios de revisión.
 
-Si ha creado un recurso o una experiencia, puede pedir a otras personas de la cadena de aprobación de su organización que revisen su trabajo y lo comenten. Aunque cualquier miembro de la organización GenStudio for Performance Marketing puede revisar un borrador, solo los aprobadores designados pueden realizar comentarios sobre un borrador o aprobarlo.
+Si ha creado un recurso o una experiencia, puede pedir a otras personas de la cadena de aprobación de su organización que revisen su trabajo. Confirme que los participantes pueden acceder al borrador y realizar las tareas de revisión que se les hayan asignado.
+Si el control de acceso basado en el proyecto está habilitado, compruebe el proyecto de los participantes y el acceso de borrador antes de solicitar la revisión. Ver [Trabajar con proyectos](/help/user-guide/work-with-projects.md).
 
 ## Iniciar una solicitud de aprobación
 
@@ -39,13 +40,13 @@ Después de generar un recurso o una experiencia, puede solicitar su revisión y
 
 1. Haga clic en el botón **[!UICONTROL Enviar para aprobación]** en la barra de menú superior del lienzo.
 
-   La ventana emergente _Enviar para aprobación_ se abre e identifica el borrador para el que solicita una revisión. Si genera varias variantes, todo el lienzo se envía a revisión.
+   La ventana emergente *Enviar para aprobación* se abre e identifica el borrador para el que solicita una revisión. Si genera varias variantes, todo el lienzo se envía a revisión.
 
-1. (Opcional) Seleccione el campo _Título_ para cambiar el título del borrador si es necesario. Los títulos de los borradores deben ser descriptivos, informativos y centrarse en el objetivo de la revisión.
+1. (Opcional) Select el campo *Título* para cambiar el título del borrador si es necesario. Los títulos de los borradores deben ser descriptivos, informativos y centrarse en el objetivo de la revisión.
 
    Al cambiar el título aquí, también se cambia el título de la experiencia de borrador subyacente.
 
-1. Seleccione aprobadores y revisores. A medida que empieza a escribir, el campo **[!UICONTROL Aprobador]** completa automáticamente el nombre de usuario del aprobador de la lista de usuarios con permisos de GenStudio for Performance Marketing para ver y aprobar.
+1. Aprobadores y revisores de Select. A medida que empieza a escribir, el campo **[!UICONTROL Aprobador]** completa automáticamente el nombre de usuario del aprobador de la lista de usuarios con permisos de GenStudio for Performance Marketing para ver y aprobar.
 
    El botón **[!UICONTROL Enviar]** está habilitado después de que haya escrito al menos un nombre de aprobador.
 
@@ -57,7 +58,7 @@ Después de generar un recurso o una experiencia, puede solicitar su revisión y
 
 ## Panel de aprobación
 
-El panel _Aprobación_ proporciona información de estado actual acerca del flujo de trabajo de revisión en cuanto se inicia una solicitud de aprobación. Desde este panel, puede:
+El panel *Aprobación* proporciona información de estado actual acerca del flujo de trabajo de revisión en cuanto se inicia una solicitud de aprobación. Desde este panel, puede:
 
 * Agregar o quitar participantes de la revisión.
 * Agregar o cambiar un mensaje para los revisores.
@@ -78,17 +79,17 @@ Workfront Proof proporciona a los editores de contenido dos opciones principales
 
 1. Haga clic en **[!UICONTROL Solicitar aprobación]** en el lienzo.
 
-   Se abre la ventana emergente _Solicitar aprobación_.
+   Se abre la ventana emergente *Solicitar aprobación*.
 
 1. (Opcional) Agregue un título para su solicitud de revisión en el campo **[!UICONTROL Título]**.
 
-1. Seleccione **[!UICONTROL Invitar a personas]**.
+1. Select **[!UICONTROL Invitar a personas]**.
 
 1. Escriba el nombre de usuario o la dirección de correo electrónico del participante en el campo **[!UICONTROL Agregar nombres o correos electrónicos]**.
 
    Los nombres de los miembros de la organización aparecen como opciones a medida que introduce texto.
 
-1. Seleccione un nombre de participante y, a continuación, seleccione su función: aprobador o revisor. De forma predeterminada, se asigna a los participantes la función de aprobador.
+1. Select asigna un nombre de participante y, a continuación, selecciona su función: aprobador o revisor. De forma predeterminada, se asigna a los participantes la función de aprobador.
 
 1. (Opcional) En **[!UICONTROL Configuración]**, asigne una fecha límite para una decisión de revisión. Esta fecha no se aplica, pero recuerda a los revisores el lapso de tiempo esperado.
 
@@ -102,15 +103,15 @@ Workfront Proof proporciona a los editores de contenido dos opciones principales
 
 1. Haga clic en **[!UICONTROL Solicitar aprobación]** en el lienzo.
 
-   Se abre la ventana emergente _Solicitar aprobación_.
+   Se abre la ventana emergente *Solicitar aprobación*.
 
 1. (Opcional) Agregue un título para su solicitud de revisión en el campo **[!UICONTROL Título]**.
 
-1. Seleccione un proyecto de Workfront Proof en el menú desplegable **[!UICONTROL Proyecto]**.
+1. Select crea un proyecto de Workfront Proof desde el menú desplegable **[!UICONTROL Proyecto]**.
 
-1. Seleccione una plantilla en el menú desplegable **[!UICONTROL Usar plantilla]**.
+1. Select una plantilla del menú desplegable **[!UICONTROL Usar plantilla]**.
 
-   Se abre la ventana emergente _Solicitar aprobación_, que muestra los participantes predeterminados y las fases de revisión. Los administradores de Workfront Proof crean plantillas de aprobación y las asignan a proyectos de Workfront. El proyecto que seleccione determina tanto las opciones de plantilla como los campos que se muestran en la ventana emergente _Solicitar aprobación_.
+   Se abre la ventana emergente *Solicitar aprobación*, que muestra los participantes predeterminados y las fases de revisión. Los administradores de Workfront Proof crean plantillas de aprobación y las asignan a proyectos de Workfront. El proyecto que seleccione determina tanto las opciones de plantilla como los campos que se muestran en la ventana emergente *Solicitar aprobación*.
 
 1. (Opcional) Puede editar la plantilla para usarla en este flujo de trabajo de aprobación en particular.
 
@@ -134,11 +135,11 @@ Los ciclos de revisión y aprobación son iterativos. Los revisores sugieren cam
 
 1. Haga clic en el botón **[!UICONTROL Solicitar nueva aprobación]** en la parte superior derecha del lienzo.
 
-   Se abre la ventana emergente _Solicitar nueva aprobación_, que muestra los mismos campos que la ventana emergente _Solicitar aprobación_. Se muestra el estado de cada fase (pendiente o aún no iniciada).
+   Se abre la ventana emergente *Solicitar nueva aprobación*, que muestra los mismos campos que la ventana emergente *Solicitar aprobación*. Se muestra el estado de cada fase (pendiente o aún no iniciada).
 
 1. (Opcional) Invite a nuevos revisores o elimine los asignados actualmente.
 
-1. (Opcional) En _Configuración_, edite la fecha límite o agregue un mensaje.
+1. (Opcional) En *Configuración*, edite la fecha límite o agregue un mensaje.
 
 1. Haga clic en **[!UICONTROL Enviar]**.
 

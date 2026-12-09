@@ -37,14 +37,16 @@ topic_v2:
     internal-label: Metadata
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1546'
+source-wordcount: '1592'
 ht-degree: 1%
 ---
 # Administración de recursos y experiencias
 
 Adobe GenStudio for Performance Marketing [!DNL Content] simplifica y mejora la administración de los recursos aprobados por la marca para su uso y reutilización en el recorrido de marketing digital.
+
+Si el control de acceso basado en proyectos está habilitado, [seleccione el proyecto deseado](/help/user-guide/work-with-projects.md) antes de cargar o administrar el contenido de ámbito de proyecto. Confirme el acceso al elemento antes de editarlo o eliminarlo. La selección de un repositorio externo es una operación independiente de la selección de un proyecto; siga los requisitos de acceso de ese repositorio.
 
 ## [!DNL Content] galería
 
@@ -70,7 +72,7 @@ Si determinadas opciones de filtro no están visibles, indica que ninguna planti
 
 1. En _[!DNL Content]_, seleccione la sección **[!UICONTROL Assets]**.
 
-1. Seleccione un repositorio de recursos de la lista **[!UICONTROL Ubicación]** o verifique que está viendo el repositorio de recursos correcto. `GenStudio assets` es el repositorio predeterminado.
+1. Select un repositorio de recursos de la lista **[!UICONTROL Ubicación]**, o verifique que está viendo el repositorio de recursos correcto. `GenStudio assets` es el repositorio predeterminado.
 
    >[!IMPORTANT]
    >
@@ -82,7 +84,7 @@ Si determinadas opciones de filtro no están visibles, indica que ninguna planti
 
    Cuanto más limitada sea la búsqueda, menos opciones de filtro estarán disponibles. Haga clic en **[!UICONTROL Borrar todo]** para eliminar todos los filtros.
 
-1. Seleccione un recurso para obtener una vista completa y una lista de detalles.
+1. Select usa un recurso para obtener una vista completa y una lista de detalles.
 
    Haga clic en **[!UICONTROL Descargar]** (flecha abajo) para usar el recurso en la estación de trabajo local.
 
@@ -92,7 +94,7 @@ De manera predeterminada, los recursos que agrega a [!DNL Content] a través del
 
 La lista **[!UICONTROL Ubicación]** sobre la galería _[!UICONTROL Assets]_ a la derecha permite seleccionar entre repositorios de Adobe Experience Manager (AEM) conectados [!DNL Assets Content Hub].
 
-![Lista de ubicaciones de repositorios](/help/assets/content-location-selection.png "Seleccione un repositorio de contenido"){width="350"}
+![Lista de ubicaciones de repositorios](/help/assets/content-location-selection.png "Select es un repositorio de contenido"){width="350"}
 
 Al seleccionar un repositorio de AEM, la galería muestra un inventario de los recursos de ese repositorio, lo que le permite aprovechar los recursos aprobados de estos repositorios como entradas para la creación de contenido. Las opciones de filtro cambian para reflejar las categorías configuradas en [!DNL AEM Assets Content Hub].
 
@@ -136,7 +138,7 @@ Al agregar recursos a [!DNL Content], se almacenan en el repositorio `GenStudio 
 
 4. Para permitir la detección, agregue detalles opcionales como _Nombre de marca_, _Personas_, _Región_ y _Palabras clave_ en la sección **Más detalles**.
 
-   Cuantos más detalles proporcione, más experimentará las sólidas capacidades de GenStudio for Performance Marketing. Seleccione uno o más detalles de la lista o introduzca uno nuevo cuando corresponda, por ejemplo, con palabras clave. Cada detalle que agregue aparecerá debajo de la lista. Haga clic **`x`** para eliminar un detalle.
+   Cuantos más detalles proporcione, más experimentará las sólidas capacidades de GenStudio for Performance Marketing. Select uno o más detalles de la lista o introduzca uno nuevo cuando corresponda, por ejemplo, con palabras clave. Cada detalle que agregue aparecerá debajo de la lista. Haga clic **`x`** para eliminar un detalle.
 
    Los detalles que agregue se aplicarán a todos los recursos agregados en esta acción.
 
@@ -223,16 +225,16 @@ Criterios para mejorar imágenes con la característica [!DNL Edit in Adobe Expr
 
 1. Cuando esté satisfecho con la imagen actualizada, haga clic en **[!UICONTROL Guardar una copia]** en la esquina superior derecha.
 
-1. Seleccione el formato de archivo (JPG o PNG) y haga clic en **[!UICONTROL Guardar una copia]**.
+1. Select el formato de archivo (JPG o PNG) y haga clic en **[!UICONTROL Guardar una copia]**.
 
 1. En la ventana emergente _[!UICONTROL Guardar una copia del recurso]_, actualice **[!UICONTROL Nombre del recurso]**.
 
-   - Seleccione **[!UICONTROL Mismos detalles que el recurso original]** para transferir los detalles del recurso a la nueva imagen.
+   - Select **[!UICONTROL Los mismos detalles que el recurso original]** para transferir los detalles del recurso a la nueva imagen.
 
    - Expanda la sección **[!UICONTROL Más detalles]** para actualizar las directrices y otros metadatos.
 
    >[!TIP]
    >
-   >Cuantos más detalles proporcione, más experimentará las sólidas capacidades de GenStudio for Performance Marketing. Seleccione uno o más detalles de la lista o introduzca uno nuevo cuando corresponda, por ejemplo, con palabras clave. Cada detalle que agregue aparecerá debajo de la lista. Haga clic **`x`** para eliminar un detalle.
+   >Cuantos más detalles proporcione, más experimentará las sólidas capacidades de GenStudio for Performance Marketing. Select uno o más detalles de la lista o introduzca uno nuevo cuando corresponda, por ejemplo, con palabras clave. Cada detalle que agregue aparecerá debajo de la lista. Haga clic **`x`** para eliminar un detalle.
 
 1. Haga clic en **[!UICONTROL Guardar]**.

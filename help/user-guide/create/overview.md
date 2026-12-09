@@ -1,6 +1,6 @@
 ---
-title: Descripción general de GenStudio for Performance Marketing [!DNL Create]
-description: Genere rápidamente contenido de alto rendimiento que no pertenezca a la marca con IA generativa en Adobe GenStudio for Performance Marketing [!DNL Create].
+title: Información general de GenStudio for Performance Marketing [!DNL Create]
+description: Genere rápidamente contenido de alto rendimiento y de marca con IA generativa en Adobe GenStudio for Performance Marketing [!DNL Create].
 level: Beginner
 feature: Create Canvas, Create Prompt, Generative AI, Variant Generation, Content Generation
 exl-id: ca5ee31c-d2c2-42fb-a6bf-05fd63fe86d2
@@ -49,20 +49,20 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8565bb7f27db5d641613d56e5767882dcaaf60ae
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 909
-ht-degree: 71%
-
+source-wordcount: '985'
+ht-degree: 60%
 ---
-
 # GenStudio for Performance Marketing [!DNL Create]
 
 GenStudio for Performance Marketing [!DNL Create] aprovecha el poder de Adobe GenAI para permitir que los especialistas en marketing y los equipos distribuidos creen experiencias de alto rendimiento y de marca.
 
+Si el control de acceso basado en proyectos está habilitado, [seleccione el proyecto](/help/user-guide/work-with-projects.md) antes de elegir recursos y generar contenido. Los borradores existentes en el lienzo de Adobe Express se conservan mediante la migración del almacenamiento. Los borradores existentes de experiencias creadas con plantillas de HTML no se conservan y ya no están disponibles después de la migración de almacenamiento. Para reanudar un borrador asignado en el lienzo de Adobe Express, utilice su proyecto asociado. Para un borrador retenido etiquetado como [!UICONTROL Sin asignar], consulte [Asignar un borrador existente a un proyecto](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project).
+
 ![Crear página principal](/help/assets/create-home.png){width="600" zoomable="yes"}
 
-La página de inicio de [!DNL Create] está organizada en secciones de canal—_Medios de propiedad_, _Medios de pago_ y _Contenido_—y en una sección de _Recientes_ que muestra todos los borradores recientes y el contenido publicado. Cada sección de canal permite la creación de contenido para ese conjunto específico de canales. Por ejemplo, ve a la sección _Medios en propiedad_ para empezar a crear un correo electrónico o banner.
+La página de inicio de [!DNL Create] está organizada en secciones de canal—_Medios de propiedad_, _Medios de pago_ y _Contenido_— y una sección de _Recientes_ para borradores recientes y contenido publicado disponible para usted. Cada sección de canal permite la creación de contenido para ese conjunto específico de canales. Por ejemplo, ve a la sección _Medios en propiedad_ para empezar a crear un correo electrónico o banner.
 
 Con [!DNL Create], puede generar contenido para los siguientes canales:
 
@@ -82,132 +82,69 @@ Los editores y administradores de sistema tienen acceso completo a [!DNL Create]
 
 ## Casos de uso de [!DNL Create]
 
-<table style="table-layout:fixed">
-
-<tr style="border: 0;">
-
-   <td align="center" valign="top" width="100">
-
-      <a href="/help/user-guide/create/create-email-experience.md">
-
-      <img alt="Crear contenido nuevo" src="../../assets/icons/icon-create.svg" width="35">
-
-      </a>
-
-      <div>
-
-         <a href="/help/user-guide/create/create-email-experience.md">
-
-         <strong>Crear una experiencia de correo electrónico</strong>
-
-         </a>
-
-      </div>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="/help/user-guide/create/create-meta-ad.md">
-
-      <img alt="Crear una experiencia de anuncio de Meta" src="../../assets/icons/icon-addContent.png" width="35">
-
-      </a>
-
-      <div>
-
-         <a href="/help/user-guide/create/create-meta-ad.md">
-
-         <strong>Crear una experiencia de anuncio en Meta</strong>
-
-         </a>
-
-      </div>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="/help/user-guide/create/create-linkedin.md">
-
-      <img alt="Crear una experiencia de publicidad de LinkedIn" src="../../assets/icons/icon-dataAnalytics.svg" width="35">
-
-      </a>
-
-      <div>
-
-         <a href="/help/user-guide/create/create-linkedin.md">
-
-         <strong>Crear una experiencia de anuncio de LinkedIn</strong>
-
-         </a>
-
-      </div>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="/help/user-guide/create/create-display-ad.md">
-
-      <img alt="Crear una experiencia de anuncio en pantalla" src="../../assets/icons/icon-addTemplate.svg" width="35">
-
-      </a>
-
-      <div>
-
-         <a href="/help/user-guide/create/create-display-ad.md">
-
-         <strong>Crear una experiencia de anuncio en pantalla</strong>
-
-         </a>
-
-      </div>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="/help/user-guide/create/create-banner-experience.md">
-
-      <img alt="Crear una experiencia de banner" src="../../assets/icons/icon-search.png" width="35">
-
-      </a>
-
-      <div>
-
-         <a href="/help/user-guide/create/create-banner-experience.md">
-
-         <strong>Crear una experiencia de banner</strong>
-
-         </a>
-
-      </div>
-
-   </td>
-
-   <td align="center" valign="top" width="100">
-
-      <a href="/help/user-guide/create/generate-assets.md">
-
-      <img alt="Creación de imágenes" src="../../assets/icons/icon-asset.svg" width="35">
-
-      </a>
-
-      <div>
-
-         <a href="/help/user-guide/create/generate-assets.md">
-
-         <strong>Generar imágenes</strong>
-
-         </a>
-
-      </div>
-
-   </td>
-
-</tr>
-
+<table style="table-layout:fixed">
+<tr style="border: 0;">
+   <td align="center" valign="top" width="100">
+      <a href="/help/user-guide/create/create-email-experience.md">
+      <img alt="Crear contenido nuevo" src="../../assets/icons/icon-create.svg" width="35">
+      </a>
+      <div>
+         <a href="/help/user-guide/create/create-email-experience.md">
+         <strong>Crear una experiencia de correo electrónico</strong>
+         </a>
+      </div>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="/help/user-guide/create/create-meta-ad.md">
+      <img alt="Crear una experiencia de anuncio de Meta" src="../../assets/icons/icon-addContent.png" width="35">
+      </a>
+      <div>
+         <a href="/help/user-guide/create/create-meta-ad.md">
+         <strong>Crear una experiencia de anuncio en Meta</strong>
+         </a>
+      </div>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="/help/user-guide/create/create-linkedin.md">
+      <img alt="Crear una experiencia de publicidad de LinkedIn" src="../../assets/icons/icon-dataAnalytics.svg" width="35">
+      </a>
+      <div>
+         <a href="/help/user-guide/create/create-linkedin.md">
+         <strong>Crear una experiencia de anuncio de LinkedIn</strong>
+         </a>
+      </div>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="/help/user-guide/create/create-display-ad.md">
+      <img alt="Crear una experiencia de anuncio en pantalla" src="../../assets/icons/icon-addTemplate.svg" width="35">
+      </a>
+      <div>
+         <a href="/help/user-guide/create/create-display-ad.md">
+         <strong>Crear una experiencia de anuncio en pantalla</strong>
+         </a>
+      </div>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="/help/user-guide/create/create-banner-experience.md">
+      <img alt="Crear una experiencia de banner" src="../../assets/icons/icon-search.png" width="35">
+      </a>
+      <div>
+         <a href="/help/user-guide/create/create-banner-experience.md">
+         <strong>Crear una experiencia de banner</strong>
+         </a>
+      </div>
+   </td>
+   <td align="center" valign="top" width="100">
+      <a href="/help/user-guide/create/generate-assets.md">
+      <img alt="Creación de imágenes" src="../../assets/icons/icon-asset.svg" width="35">
+      </a>
+      <div>
+         <a href="/help/user-guide/create/generate-assets.md">
+         <strong>Generar imágenes</strong>
+         </a>
+      </div>
+   </td>
+</tr>
 </table>
 
 GenStudio for Performance Marketing permite que los especialistas en marketing **creen nuevo contenido de marketing**. En este caso de uso, use [directrices](/help/user-guide/guidelines/overview.md) definidas e imágenes de inspiración para informar la creación de contenido alineado con la marca.

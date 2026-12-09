@@ -1,6 +1,6 @@
 ---
 title: GenStudio for Performance Marketing [!DNL Brands]
-description: GenStudio for Performance Marketing [!DNL Brands]  es una colección completa de recursos de marca (copias de marketing, imágenes, experiencias y mucho más) para informar la creación de contenido alineado con la marca.
+description: GenStudio for Performance Marketing [!DNL Brands] es una colección completa de recursos de marca (copias de marketing, imágenes, experiencias, etc.) que sirve de base para crear contenido alineado con la marca.
 feature: Brand Personalization, Variant Generation, Generative AI
 exl-id: 34cd40d5-8851-48c2-8bf3-5a07eea05013
 TQID: https://experienceleague.adobe.com/mZ70azBCwP8KshE6iX7hwGvEWawBkU36aDejZbAkRAY
@@ -31,18 +31,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8e0898054576454bad9ecdbd1a48b17f955e138
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 1526
+source-wordcount: '1669'
 ht-degree: 2%
-
 ---
-
 # GenStudio for Performance Marketing [!DNL Brands]
 
 Una marca distingue a una organización, producto, servicio o concepto de otros. Algunos aspectos de una marca son objetivos, como un logotipo, mientras que otros son subjetivos, como el tono de voz.
 
 GenStudio for Performance Marketing usa toda la información de marca de su [!DNL Brand], la asocia con la información de [!DNL Product] y [!DNL Persona], y crea una identidad de marca completa. Esta identidad de marca se utiliza para informar la creación de contenido en la marca mediante la tecnología de IA generativa de Adobe.
+
+Con el control de acceso basado en proyectos, los administradores de sistemas pueden crear y publicar directrices de marca en cualquier proyecto al que tengan acceso. Los usuarios pueden examinar las marcas publicadas en los proyectos a los que están invitados, no solo en el proyecto activo. La exploración de una marca no la agrega automáticamente al proyecto actual. No es necesario el anterior procedimiento de configuración de permisos de marca independiente. Ver [Trabajar con proyectos](/help/user-guide/work-with-projects.md).
 
 ## Administrar marcas
 
@@ -55,6 +55,14 @@ Debe [publicar un [!DNL Brand]](/help/user-guide/guidelines/add-guidelines.md#pu
 Las marcas publicadas se pueden editar (los cambios están disponibles inmediatamente), duplicar o cancelar su publicación. Solo se puede utilizar el(la) [!DNL brands] publicado(a) para crear y validar contenido. Consulte [Agregar directrices](/help/user-guide/guidelines/add-guidelines.md#manage-brands).
 
 Las [!DNL Brands] eliminadas se archivan durante 30 días y se pueden recuperar dentro de ese período.
+
+## Uso compartido de marcas entre proyectos
+
+Para las organizaciones con control de acceso basado en proyectos, agregue una referencia para compartir una marca accesible con el proyecto actual. Esto asocia la marca con el proyecto de destino sin moverlo de su proyecto de origen.
+
+En el proyecto de destino, abre **[!UICONTROL Marcas]** y elige **[!UICONTROL Todas las marcas]** en el grupo **[!UICONTROL Todos los proyectos]** en la lista desplegable de filtros. Abra el menú **[!UICONTROL Más acciones]** de la tarjeta de marca y, a continuación, seleccione **[!UICONTROL Agregar referencia]**.
+
+Consulte [Compartir una marca con el proyecto actual](/help/user-guide/work-with-projects.md#share-a-brand-with-the-current-project) para ver el procedimiento ilustrado.
 
 ## Directrices de marcas
 
@@ -76,7 +84,7 @@ La siguiente tabla muestra cada categoría de directrices de voz de marca y ejem
 
 | Categoría de directriz | Descripción | Prácticas recomendadas |
 | ------------------| :---------- | :---------- |
-| [!UICONTROL Tono de voz] | Personalidad de la marca expresada a través de la comunicación escrita | Utilice palabras descriptivas para transmitir claramente la emoción y el tono de la marca. <br>_Ejemplos_: &quot;genuino&quot;, &quot;juguetón&quot;<br><br>Sea conciso (3-6 pautas) y céntrese en los atributos clave de voz de la marca.<br><br>Seleccione palabras/frases que sean coherentes en todos los canales de comunicación para crear una identidad de marca coherente. |
+| [!UICONTROL Tono de voz] | Personalidad de la marca expresada a través de la comunicación escrita | Utilice palabras descriptivas para transmitir claramente la emoción y el tono de la marca. <br>_Ejemplos_: &quot;genuino&quot;, &quot;juguetón&quot;<br><br>Sea conciso (3-6 pautas) y céntrese en los atributos clave de voz de la marca.<br><br>Palabras y frases de Select que son coherentes en todos los canales de comunicación para crear una identidad de marca coherente. |
 | [!UICONTROL Valores de marca] | Principios que impulsan la cultura de marca, la experiencia del cliente y las estrategias empresariales | Utilice palabras descriptivas para transmitir la misión, la visión y las necesidades de audiencia de la marca. <br>_Ejemplos_: &quot;autenticidad&quot;, &quot;inspirador&quot;, &quot;progresivo&quot;<br><br>Sea conciso (directrices de 3 a 6) y céntrese en los valores o temas principales de la marca. |
 | [!UICONTROL Directrices editoriales] | Directrices de comunicación que definen las prácticas recomendadas para crear mensajes de marca | Use frases positivas (5-10 directrices) para establecer una base sólida.<br>_Ejemplos_: &quot;Use un lenguaje sencillo y accesible&quot; en lugar de &quot;Evite usar jerga&quot;<br><br>Proporcione instrucciones claras y procesables. <br>_Ejemplos_: &quot;Mantén frases de menos de 20 palabras&quot; en lugar de &quot;Sé conciso&quot;<br><br>Refleja el estilo de tu marca, por ejemplo, usando preferencias de sintaxis específicas. <br>_Ejemplos_: &quot;Use un guión largo en lugar de dos puntos&quot;, &quot;Use el caso de las oraciones&quot;<br><br>Cree directrices precisas que mantengan la coherencia en los resultados. |
 | [!UICONTROL Restricciones editoriales] | Directrices de comunicación que definen lo que se debe evitar en la mensajería de marca | Utilice frases negativas directas (5-10 directrices) para especificar lo que se debe evitar. <br>_Ejemplo_: &quot;Evite usar...&quot;<br><br>Proporcione instrucciones claras y procesables. <br>_Ejemplo_: &quot;Evitar preguntas retóricas&quot; |

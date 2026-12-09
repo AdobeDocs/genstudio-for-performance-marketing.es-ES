@@ -40,18 +40,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 8ec5d89113f24b91b4d963124050eaf4bf1bf368
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 3023
+source-wordcount: '3065'
 ht-degree: 0%
-
 ---
-
 # Adición de directrices
 
 GenStudio for Performance Marketing le permite establecer directrices definidas por el usuario que garantizan que cualquier contenido generado por IA se personalice para alinearse con la identidad de una marca. Esta página ofrece instrucciones para configurar y utilizar cada directriz disponible específica. Para obtener una explicación general, vea la [descripción general de las directrices](/help/user-guide/guidelines/overview.md).
 
 Añadir directrices a GenStudio for Performance Marketing es un paso importante en el proceso de creación. Las directrices informan el proceso de creación de contenido, junto con mensajes definidos por el usuario, [comprobaciones de accesibilidad y contenido](overview.md#compliance) y la tecnología de IA generativa de Adobe para crear recursos impactantes.
+
+Si el control de acceso basado en proyectos está habilitado, [seleccione el proyecto deseado](/help/user-guide/work-with-projects.md) antes de agregar las directrices con ámbito de proyecto. Los administradores del sistema pueden crear y publicar directrices de marca en cualquier proyecto al que tengan acceso. Los usuarios pueden ver las marcas publicadas en todos los proyectos a los que están invitados.
 
 Las directrices pueden estar definidas por el usuario o pueden existir como directrices predeterminadas, como [default [!DNL Brand] channel guidelines](/help/user-guide/guidelines/brands.md#default-channel-guidelines).
 
@@ -88,7 +88,7 @@ Ver [[!DNL Brands]](/help/user-guide/guidelines/brands.md).
 
    Puede adjuntar hasta cinco archivos PDF para un máximo de 500 MB.
 
-1. Seleccione **[!UICONTROL Agregar marca]**.
+1. Select **[!UICONTROL Agregar marca]**.
 
    Con la tecnología de IA generativa de Adobe, GenStudio for Performance Marketing extrae información de los documentos cargados y comienza a crear su marca. La información de la marca, como la voz de la marca, el canal y las directrices de imagen, se rellena a medida que se ensamblan las directrices de los documentos de marca.
 
@@ -100,9 +100,9 @@ Puede agregar manualmente los detalles de la marca, en lugar de cargar documento
 
 **Para agregar manualmente una marca**:
 
-1. Seleccione el botón **[!UICONTROL Agregar marca]**.
+1. Select usa el botón **[!UICONTROL Agregar marca]**.
 1. Elija **[!UICONTROL Cargar manualmente]** e introduzca un nombre de marca en la ventana emergente _Elija una forma de agregar su marca_.
-1. Seleccione **[!UICONTROL Agregar marca]**.
+1. Select **[!UICONTROL Agregar marca]**.
 
    Se crea y se muestra una nueva marca en blanco.
 
@@ -115,7 +115,7 @@ Puede agregar manualmente los detalles de la marca, en lugar de cargar documento
    - _Cuándo usar esta marca_: Haz clic en **[!UICONTROL Agregar]** (o haz clic en el campo de texto para cambiar el texto existente) e introduce información general e información de uso sobre la marca. Haga clic en **[!UICONTROL Guardar cambios]**.
    - [_[!DNL Brand] directrices de voz _](brands.md#brand-voice-guidelines): Agregue información aplicable en cada campo de directrices.
 
-     ![Agregar [!DNL Brand] directrices de voz &#x200B;](/help/assets/brand-voice-add.png){width="500" zoomable="yes"}
+     ![Agregar [!DNL Brand] directrices de voz ](/help/assets/brand-voice-add.png){width="500" zoomable="yes"}
 
    - [_Directrices de imagen_](brands.md#image-guidelines): haga clic en **[!UICONTROL Agregar categoría]** para agregar categorías de guía como &quot;Directrices generales de arte&quot; o &quot;Fotografía de producto&quot;. Rellene las directrices en cada categoría añadida.
    - [_Directrices de canal_](brands.md#channel-guidelines): haga clic en cada canal disponible y agregue las directrices correspondientes.
@@ -149,10 +149,10 @@ Si se crea un(a) [!DNL Brand] con extracción de documento (en lugar de agregars
 
 **Cambiar manualmente la imagen en miniatura de[!DNL Brand]**:
 
-1. Seleccione **[!UICONTROL Cambiar miniatura]** en el menú de acciones.
+1. Select **[!UICONTROL Cambiar miniatura]** del menú de acciones.
 1. Cargar una nueva imagen en la ficha _Cargar_.
 1. En _[!UICONTROL Cambiar miniatura]_, cambie la imagen cargada.
-1. Seleccione **[!UICONTROL Actualizar]** para guardar la imagen como su imagen en miniatura de [!DNL Brand].
+1. Select **[!UICONTROL Actualice]** para guardar la imagen como su imagen en miniatura de [!DNL Brand].
 
 Puede seleccionar un logotipo de [!DNL Brand] existente en la vista de la ficha [!UICONTROL Logotipos] para [!DNL Brand]. Haga clic para abrir un logotipo y seleccione **[!UICONTROL Usar como miniatura de marca]** en el menú de acción.
 
@@ -180,7 +180,7 @@ En _[!DNL Brands]_, cualquier borrador o [!DNL Brands] publicado aparecerá como
 
 [!DNL brand] muestra un punto verde y &quot;Publicado&quot; junto al nombre, y aparece un botón **[!UICONTROL Editar[!DNL brand]]** en lugar del botón **[!UICONTROL Publicar]**.
 
-**Para cancelar la publicación de un(a) [!DNL brand]** publicado(a), haga clic en la marca para abrirlo y luego en **[!UICONTROL Cancelar la publicación]** en el menú de acciones (icono de tres puntos).
+**Para cancelar la publicación de un(a)[!DNL brand]** publicado(a), haga clic en la marca para abrirlo y luego en **[!UICONTROL Cancelar la publicación]** en el menú de acciones (icono de tres puntos).
 
 La marca publicada ya está disponible para su uso en [_[!DNL Create]_](/help/user-guide/create/overview.md) y [_[!DNL Content]_](/help/user-guide/content/overview.md).
 
@@ -195,11 +195,11 @@ Para **ver la información de marca**, haz clic en **[!UICONTROL [!DNL Brands]]*
 1. En **[!DNL Brands]**, haga clic en para abrir una marca definida.
 1. Para ver los detalles individuales o modificar las directrices, haga clic en [**[!UICONTROL Directrices de voz de marca]**](brands.md#brand-voice-guidelines), [**[!UICONTROL Directrices de imagen]**](brands.md#image-guidelines), [**[!UICONTROL Directrices de canal]**](brands.md#channel-guidelines), [**[!UICONTROL Logotipos]**](brands.md#logos) o [**[!DNL Colors]**](brands.md#colors) en la parte superior.
 1. Para administrar el logotipo de una marca, haz clic en [**[!UICONTROL Logotipos]**](brands.md#logos) en la parte superior y haz clic en el menú de acción (tres puntos).
-   1. Seleccione **[!UICONTROL Ver detalles]** para ver información de [!DNL Brand], como _Formato_ y _Tamaño_.
-   1. Seleccione **[!UICONTROL Descargar]** para descargar el logotipo.
-   1. Seleccione [**[!UICONTROL Usar como miniatura de marca]](#change-brand-thumbnail) para establecer el logotipo como imagen en miniatura.
-   1. Seleccione **[!UICONTROL Rename]** para cambiar el nombre del logotipo.
-   1. Seleccione **[!UICONTROL Eliminar]** para eliminar el logotipo.
+   1. Select **[!UICONTROL Ver detalles]** para ver información de [!DNL Brand], como _Formato_ y _Tamaño_.
+   1. Select **[!UICONTROL Descargar]** para descargar el logotipo.
+   1. Select [**[!UICONTROL Use como miniatura de marca]](#change-brand-thumbnail) para establecer el logotipo como imagen en miniatura.
+   1. Select **[!UICONTROL Rename]** para cambiar el nombre del logotipo.
+   1. Select **[!UICONTROL Delete]** para eliminar el logotipo.
 1. Para cambiar el nombre de una marca existente, haga clic en el título e introduzca uno nuevo.
 1. Para duplicar una marca existente, selecciona **[!UICONTROL Duplicate]** del menú de acción _[!DNL Brands]_.
    1. Escriba un nombre de marca en la ventana emergente _Marca duplicada_ y haga clic en **[!UICONTROL Marca duplicada]**.
@@ -234,7 +234,7 @@ Ver [[!DNL Personas]](/help/user-guide/guidelines/personas.md).
 
    Puede adjuntar hasta cinco archivos PDF o DOC por un máximo de 500 MB.
 
-1. Seleccione **[!UICONTROL Agregar personalidades]**.
+1. Select **[!UICONTROL Agregar personalidades]**.
 
    Con la tecnología de IA generativa de Adobe, GenStudio for Performance Marketing extrae información de los documentos cargados y comienza a crear su personalidad. A medida que se reúne cada directriz de sus documentos personales, verá detalles como la voz personal, el canal y las directrices de imagen.
 
@@ -246,7 +246,7 @@ Puede agregar manualmente los detalles de la persona, en lugar de cargar documen
 
 **Para agregar manualmente un perfil**:
 
-1. Seleccione el botón **[!UICONTROL Agregar persona]** y elija **[!UICONTROL Agregar manualmente]**.
+1. Select el botón **[!UICONTROL Agregar persona]** y elige **[!UICONTROL Agregar manualmente]**.
 1. Haga clic en **[!UICONTROL Continuar]**.
 
    Puede rellenar varias directrices e imágenes opcionales para crear su personalidad.
@@ -286,11 +286,11 @@ Puede agregar manualmente los detalles de la persona, en lugar de cargar documen
 
 ### Administrar [!DNL Personas]
 
-En la página de inicio de _[!DNL Personas]_, puedes **abrir un elemento[!DNL Persona]**&#x200B;ya creado para editarlo o revisarlo, o **eliminar un elemento personal**&#x200B;de la lista:
+En la página de inicio de _[!DNL Personas]_, puedes **abrir un elemento[!DNL Persona]**ya creado para editarlo o revisarlo, o **eliminar un elemento personal**de la lista:
 
-- Seleccione **[!UICONTROL Abrir]** en el menú de acciones de [!DNL Personas] para revisar un perfil existente.
-- Seleccione **[!UICONTROL Eliminar]** del menú de acción [!DNL Personas] para **eliminar** una persona.
-- Seleccione **[!UICONTROL Cambiar nombre]** del menú de acción [!DNL Personas] para **Cambiar nombre** de persona.
+- Select **[!UICONTROL Abrir]** desde el menú de acciones de [!DNL Personas] para revisar un perfil existente.
+- Select **[!UICONTROL Eliminar]** del menú de acción [!DNL Personas] para **eliminar** una persona.
+- Select **[!UICONTROL Cambiar nombre]** del menú de acción [!DNL Personas] a **Cambiar nombre** como persona.
 
 ## Agregar [!DNL Products]
 
@@ -313,14 +313,14 @@ Puede cargar sus propios documentos de producto para rellenar nuevos productos.
 
 Ver [[!DNL Products]](/help/user-guide/guidelines/products.md).
 
-1. Seleccione el botón **[!UICONTROL Agregar producto]**.
+1. Select presionó el botón **[!UICONTROL Agregar producto]**.
 1. Elija **[!UICONTROL Cargar archivos]** e introduzca un nombre de producto en la ventana emergente _Elija una forma de agregar su producto_.
 1. Seleccione **[!UICONTROL Continuar]**.
 1. Examine y adjunte o arrastre sus documentos de directrices de productos a la ventana emergente _[!UICONTROL Agregar su producto]_.
 
    Puede adjuntar hasta cinco archivos PDF o DOC por un máximo de 500 MB.
 
-1. Seleccione **[!UICONTROL Agregar productos]**.
+1. Select **[!UICONTROL Agregar productos]**.
 
    Con la tecnología de IA generativa de Adobe, GenStudio for Performance Marketing analiza los documentos cargados para crear el perfil del producto. A medida que se procesa cada directriz de los documentos del producto, verá información como las descripciones de los productos, las propuestas de valores y las preferencias de mensajería.
 
@@ -332,7 +332,7 @@ Puede agregar manualmente los detalles del producto, en lugar de cargar document
 
 **Para agregar manualmente un producto**:
 
-1. Seleccione el botón **[!UICONTROL Agregar producto]** y elija **[!UICONTROL Agregar manualmente]**.
+1. Select el botón **[!UICONTROL Agregar producto]** y elige **[!UICONTROL Agregar manualmente]**.
 1. Haga clic en **[!UICONTROL Continuar]**.
 
    Puede rellenar varios datos opcionales para crear el producto.
@@ -370,21 +370,21 @@ Puede agregar manualmente los detalles del producto, en lugar de cargar document
 
 ### Administrar [!DNL Products]
 
-En el inicio de _[!DNL Products]_, puede **abrir un elemento[!DNL Product]**&#x200B;ya creado para editarlo o revisarlo, o **eliminar un producto**&#x200B;de la lista:
+En el inicio de _[!DNL Products]_, puede **abrir un elemento[!DNL Product]**ya creado para editarlo o revisarlo, o **eliminar un producto**de la lista:
 
-- Seleccione **[!UICONTROL Abrir]** del menú de acciones [!DNL Products] para revisar un producto existente.
-- Seleccione **[!UICONTROL Eliminar]** del menú de acción [!DNL Products] para **eliminar** un producto.
-- Seleccione **[!UICONTROL Rename]** del menú de acción [!DNL Products] para **Rename** un producto.
+- Select **[!UICONTROL Abrir]** desde el menú de acciones [!DNL Products] para revisar un producto existente.
+- Select **[!UICONTROL Eliminar]** del menú de acción [!DNL Products] para **eliminar** un producto.
+- Select **[!UICONTROL Rename]** del menú de acción [!DNL Products] a **Rename** un producto.
 
 ## Agregar [!DNL Audiences]
 
 >[!NOTE]
 >
->La característica [!DNL Audiences] requiere la incorporación del equipo de Adobe para que aparezca en GenStudio. Si _[!DNL Audiences]_&#x200B;no aparece en los parámetros de la plantilla, comuníquese con el representante de Adobe.
+>La característica [!DNL Audiences] requiere la incorporación del equipo de Adobe para que aparezca en GenStudio. Si _[!DNL Audiences]_no aparece en los parámetros de la plantilla, comuníquese con el representante de Adobe.
 
 [!DNL Audiences] proporciona segmentos de clientes segmentados desde Adobe Real-Time Customer Data Platform (RTCDP), lo que aporta datos de segmentación precisos al flujo de trabajo de generación de contenido. GenStudio for Performance Marketing aprovecha las definiciones de audiencia para ayudarle a crear contenido de marketing personalizado y adaptado a segmentos de clientes específicos.
 
-[!DNL Audiences] aparece como una lista desplegable en el panel de parámetros, en [el flujo de trabajo _[!DNL Create]_](../create/overview.md#templates)._[!DNL Audiences]_ puede agregar especificidad a _[!DNL Personas]_&#x200B;cuando se utilizan ambas directrices, pero también se puede utilizar de forma independiente de forma eficaz.
+[!DNL Audiences] aparece como una lista desplegable en el panel de parámetros, en [el flujo de trabajo _[!DNL Create]_](../create/overview.md#templates)._[!DNL Audiences]_ puede agregar especificidad a _[!DNL Personas]_cuando se utilizan ambas directrices, pero también se puede utilizar de forma independiente de forma eficaz.
 
 Durante la incorporación, las definiciones de audiencia se importan y transforman en un formato compatible con GenStudio. Este proceso suele tardar unos días en completarse. Póngase en contacto con el equipo de Adobe para iniciarlo.
 
@@ -392,14 +392,14 @@ Durante la incorporación, las definiciones de audiencia se importan y transform
 
 - Acceso de la organización a Adobe Real-Time Customer Data Platform
 - Audiencias existentes ya configuradas en los entornos limitados de RTCDP
-- La integración de _[!DNL Audience]_&#x200B;requiere un proceso de incorporación manual por parte del equipo de Adobe
+- La integración de _[!DNL Audience]_requiere un proceso de incorporación manual por parte del equipo de Adobe
 
 **Para seleccionar una audiencia**:
 
-1. En [el flujo de trabajo _[!DNL Create]_](../create/overview.md#templates), seleccione una plantilla y haga clic en el botón **[!UICONTROL Usar]**&#x200B;para abrir el borrador.
+1. En [el flujo de trabajo _[!DNL Create]_](../create/overview.md#templates), seleccione una plantilla y haga clic en el botón **[!UICONTROL Usar]**para abrir el borrador.
 1. En la lista de parámetros, haga clic en el menú desplegable _[!UICONTROL Audiencia]_ para ver todas las audiencias disponibles.
    ![Menú desplegable Audiencia en el panel Parámetros personales](./audience-dropdown.png){width=450}
-1. Seleccione una audiencia para asignarla de la lista. El sistema sugiere audiencias recomendadas que se alinean con los [!DNL Persona] seleccionados, si se ha seleccionado un [!DNL Persona].
+1. Select asigna una audiencia a la que asignar desde la lista. El sistema sugiere audiencias recomendadas que se alinean con los [!DNL Persona] seleccionados, si se ha seleccionado un [!DNL Persona].
 1. Haga clic en **[!UICONTROL Ver detalles de la audiencia]** para ver la descripción ampliada y las preferencias de mensajería generadas para la audiencia seleccionada. Los detalles de la audiencia informan la generación de contenido, lo que garantiza que el creativo se ajuste a las características y preferencias específicas del segmento de destino.
    ![Panel de detalles de audiencia](./audience-details.png){width=450}
 

@@ -39,18 +39,18 @@ topic_v2:
     internal-label: Accessibility
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: d94ff1dbb6f030f0fae6eaacdbb3600c0e09c580
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 505
+source-wordcount: '546'
 ht-degree: 1%
-
 ---
-
 # Directrices de GenStudio for Performance Marketing
 
->[!VIDEO](https://video.tv.adobe.com/v/3502934?captions=spa&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3502922?learn=on)
 
 Las directrices de GenStudio for Performance Marketing se pueden cargar o añadir manualmente a GenStudio for Performance Marketing, lo que permite a los usuarios establecer directrices de marca que capturan la esencia de la identidad de una marca.
+
+Si el control de acceso basado en proyectos está habilitado, [seleccione el proyecto](/help/user-guide/work-with-projects.md) antes de crear directrices con ámbito de proyecto. Los administradores del sistema pueden crear y publicar directrices de marca en cualquier proyecto al que tengan acceso. Los usuarios pueden ver las marcas publicadas en todos los proyectos a los que están invitados.
 
 Las siguientes directrices ayudan a garantizar que cualquier contenido generado por IA se adapte a la identidad de la marca y a las especificaciones de accesibilidad, lo que permite una personalización eficaz del contenido:
 

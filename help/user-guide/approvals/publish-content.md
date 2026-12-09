@@ -23,14 +23,16 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '361'
+source-wordcount: '394'
 ht-degree: 0%
 ---
 # Publicar contenido aprobado
 
 La etapa final de la creación de contenido aprobado y alineado con la marca es guardarlo en [!DNL Content] con los metadatos apropiados. Usted (el editor de contenido o el creador) puede finalizar el recurso aprobado publicándolo en [!DNL Content].
+
+Si el control de acceso basado en proyectos está habilitado, compruebe el proyecto del borrador antes de guardar el contenido aprobado. Ver [Trabajar con proyectos](/help/user-guide/work-with-projects.md).
 
 Cuando todos los aprobadores designados aprueban un borrador, el estado del borrador cambia a **Aprobado**. Adobe GenStudio for Performance Marketing muestra la ventana emergente _Variantes aprobadas listas para publicar_ en el lienzo del editor.
 
@@ -52,7 +54,7 @@ A continuación, puede finalizar el borrador publicándolo en [!DNL Content] con
 
 ## Después de la publicación
 
-Todos los usuarios de GenStudio for Performance Marketing pueden tener acceso a los recursos o experiencias aprobados en [!DNL Content]. El panel _Detalles del recurso_ identifica el historial de carga y aprobación del recurso. Estos atributos identifican el contenido guardado:
+Cuando el control de acceso basado en proyectos está habilitado, la publicación en [!DNL Content] no concede acceso a todos los usuarios de la organización. Compruebe el proyecto de la audiencia objetivo y el acceso a los elementos. El panel _Detalles del recurso_ identifica el historial de carga y aprobación del recurso. Estos atributos identifican el contenido guardado:
 
 * **[!UICONTROL Creado por]**: Identifica al usuario de GenStudio que cargó el recurso o la experiencia.
 * **[!UICONTROL Historial de aprobación]**: Identifica la fecha y hora de aprobación y al aprobador.

@@ -29,22 +29,26 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '743'
+source-wordcount: '801'
 ht-degree: 4%
 ---
 # Asignar permisos de [!DNL Brand]
 
-De manera predeterminada, los administradores del sistema de GenStudio pueden crear y editar [!DNL Brands]. Las funciones de editor de contenido y colaborador tienen permisos de edición y creación, pero es posible que no requieran derechos de administración del sistema.
+>[!IMPORTANT]
+>
+>Este procedimiento y su vídeo están obsoletos para organizaciones con control de acceso basado en proyectos. Los pasos de configuración independientes de permisos de marca que se indican a continuación ya no son necesarios para ese modelo.
 
-Para conceder a los editores de contenido y a los colaboradores estas autorizaciones relacionadas con [!DNL Brand], un administrador del sistema de Adobe debe realizar algunas tareas de configuración adicionales en Adobe Admin Console. Consulte [Adobe Admin Console](https://helpx.adobe.com/es/enterprise/using/admin-console.html#Overview) en la _guía de administración de empresas y equipos_.
+Con el control de acceso basado en proyectos en [!DNL GenStudio for Performance Marketing], los administradores del sistema pueden crear y publicar directrices de marca en cualquier proyecto al que tengan acceso. Los usuarios pueden ver las marcas publicadas en todos los proyectos a los que están invitados.
+
+Use [roles de usuario y permisos](user-roles.md#project-access), [Trabajar con proyectos](work-with-projects.md) y [Marcas](guidelines/brands.md) para obtener orientación actual basada en proyectos. Para ver la transición de una organización existente, consulte [Migrar al control de acceso basado en proyectos](migrate-project-access-control.md).
+
+Los pasos restantes describen la configuración heredada antes del control de acceso basado en proyectos. No los utilice para una organización habilitada. Si su organización no ha realizado la transición, confirme la configuración aplicable con el equipo de la cuenta de Adobe.
 
 Añadir usuarios y grupos de usuarios son tareas básicas comunes a todos los productos de Adobe con autorizaciones que se administran mediante Admin Console. Consulte [Usuarios de Adobe Admin Console](https://helpx.adobe.com/es/enterprise/using/users.html) en la _Guía de administración de equipos y empresas_ para obtener una descripción general de la administración de usuarios y los procedimientos para agregar usuarios y grupos de usuarios.
 
-Vea este tutorial en vídeo o siga los pasos a continuación.
-
->[!VIDEO](https://video.tv.adobe.com/v/3475000?captions=spa&learn=on&enablevpops)
+El vídeo obsoleto ya no está incrustado aquí. En su lugar, utilice la guía basada en proyectos vinculada.
 
 ## Paso 1: Crear un grupo de usuarios
 
@@ -72,9 +76,9 @@ Una vez que haya creado un nuevo grupo de usuarios y agregado usuarios, puede as
 
 1. En la ficha _Perfiles de producto asignados_, haga clic en **[!UICONTROL Asignar perfil]**. Se abre la ventana emergente _Asignar productos y perfiles_.
 
-1. Seleccione `Adobe GenStudio` de la lista _Seleccionar productos_.
+1. Select `Adobe GenStudio` de la lista de _productos de Select_.
 
-1. Haga clic en **[!UICONTROL Aplicar]**. Se abre la ventana emergente _Seleccionar perfiles de producto_, que muestra los perfiles de producto asociados con Adobe GenStudio.
+1. Haga clic en **[!UICONTROL Aplicar]**. Se abre la ventana emergente _perfiles de producto de Select_, que muestra los perfiles de producto asociados con Adobe GenStudio.
 
 1. Seleccionar `Adobe GenStudio system manager`.
 
@@ -96,7 +100,7 @@ Para asignar a los usuarios el permiso para crear, editar y publicar [!DNL Brand
 
 1. En _Admin Console_, vaya a **[!UICONTROL Usuarios]** > **[!UICONTROL Grupos de usuarios]**.
 
-1. Seleccione el nombre del grupo de usuarios que creó anteriormente. Se abre la ventana emergente _Agregar usuarios a este grupo de usuarios_.
+1. Select es el nombre del grupo de usuarios que creó anteriormente. Se abre la ventana emergente _Agregar usuarios a este grupo de usuarios_.
 
 1. Agregue un usuario nuevo o existente por nombre de usuario o dirección de correo electrónico. Cuando introduce un nombre o una dirección de correo electrónico para un usuario existente, este campo se rellena automáticamente con nombres coincidentes para usuarios conocidos que pertenecen a esta organización de IMS. Obtenga información acerca de la administración de grupos de usuarios en [Administrar grupos de usuarios](https://helpx.adobe.com/es/enterprise/using/user-groups.html) en la _Guía de administración de empresas y equipos_.
 
@@ -118,7 +122,7 @@ Un _proyecto_ proporciona una ubicación de almacenamiento donde determinados us
 
 1. Haga clic en **[!UICONTROL Crear]**. Se abre la ventana emergente _Invitar al proyecto_.
 
-Consulte [Administrar proyectos](https://helpx.adobe.com/es/enterprise/using/projects-in-business-storage.html) en la _Guía de administración de empresas y equipos_.
+Consulte [Administrar proyectos](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) en la _Guía de administración de empresas y equipos_.
 
 ## Paso 5: Invitar al grupo de usuarios al proyecto
 

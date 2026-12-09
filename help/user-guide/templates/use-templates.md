@@ -38,12 +38,14 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1696'
 ht-degree: 1%
 ---
 # Trabajo con plantillas
+
+Si el control de acceso basado en proyectos está habilitado, [seleccione su proyecto](/help/user-guide/work-with-projects.md) y compruebe que la plantilla requerida esté disponible antes de crear una experiencia. No dé por hecho que una plantilla compartida es propiedad del proyecto activo o que al cambiar de proyecto cambia su uso compartido.
 
 GenStudio for Performance Marketing permite a los creadores de contenido producir rápidamente contenido de marketing coherente de la marca mediante _plantillas_. Una plantilla reduce significativamente el tiempo y el esfuerzo necesarios para generar contenido nuevo al proporcionar un punto de partida que incluye diseños y elementos de diseño preconfigurados. Para empezar, cargue una plantilla personalizada en [!DNL Content] o use una plantilla de inicio en [!DNL Create]. Las [plantillas iniciales](/help/user-guide/templates/starter-templates.md) proporcionan una forma rápida de empezar con un diseño estándar, mientras que una plantilla personalizada permite usar diseños y diseños únicos.
 
@@ -90,7 +92,7 @@ Usted [personaliza su plantilla](customize-template.md) para usarla en GenStudio
 
 ## Administración de plantillas
 
-La galería _[!DNL Templates]_&#x200B;muestra su inventario de plantillas personalizadas para generar experiencias en GenStudio for Performance Marketing.
+La galería _[!DNL Templates]_muestra su inventario de plantillas personalizadas para generar experiencias en GenStudio for Performance Marketing.
 
 ### Buscar conjunto de datos
 
@@ -113,7 +115,7 @@ Antes de cargar una plantilla, asegúrate de que esté totalmente preparada y li
 
 **Para agregar una plantilla**:
 
-1. En _[!DNL Content]_, seleccione la sección **[!UICONTROL Plantillas de HTML]**&#x200B;en la barra superior.
+1. En _[!DNL Content]_, seleccione la sección **[!UICONTROL Plantillas de HTML]**en la barra superior.
 
 1. Haga clic en **[!UICONTROL + Agregar plantilla]**.
 
