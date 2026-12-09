@@ -49,7 +49,7 @@ El perfil de producto y el permiso de proyecto tienen diferentes propósitos. La
 >
 >Esta guía se aplica a las organizaciones con el control de acceso basado en proyectos habilitado. Si su organización no ha realizado la transición, confirme la configuración aplicable con el equipo de la cuenta de Adobe.
 
-Un administrador del sistema de Adobe administra grupos de usuarios y perfiles de productos en [Adobe Admin Console](https://helpx.adobe.com/enterprise/using/admin-console.html#Overview). Siga los pasos a continuación para preparar un grupo y dar a sus miembros acceso al proyecto donde administrarán las marcas.
+Un administrador del sistema de Adobe administra grupos de usuarios y perfiles de productos en [Adobe Admin Console](https://helpx.adobe.com/es/enterprise/using/admin-console.html#Overview). Siga los pasos a continuación para preparar un grupo y dar a sus miembros acceso al proyecto donde administrarán las marcas.
 
 ## Paso 1: Crear un grupo de usuarios
 
@@ -109,7 +109,7 @@ Añadir usuarios al grupo no reemplaza la invitación del proyecto del paso 5.
 
 Elija el proyecto que contendrá las marcas. Utilice un proyecto existente o cree un proyecto para el trabajo de su equipo si es necesario. No se requiere un nombre de proyecto específico.
 
-Consulte [Administrar proyectos](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) en la _Guía de administración de empresas y equipos_.
+Consulte [Administrar proyectos](https://helpx.adobe.com/es/enterprise/using/projects-in-business-storage.html) en la _Guía de administración de empresas y equipos_.
 
 ## Paso 5: Invitar al grupo de usuarios al proyecto
 
