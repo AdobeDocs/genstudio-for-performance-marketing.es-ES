@@ -62,7 +62,7 @@ Prepare una asignación de grupos de usuarios, perfiles de producto, proyectos y
 
 Los administradores del sistema pueden crear y publicar directrices de marca en cualquier proyecto al que tengan acceso. Los usuarios pueden examinar las marcas publicadas en los proyectos a los que están invitados. La exploración entre proyectos no agrega automáticamente una referencia de marca al proyecto actual.
 
-Consulte [Aprovisionamiento de productos](product-provisioning.md), [Funciones de usuario y permisos](user-roles.md) y [Administrar proyectos en el almacenamiento empresarial](https://helpx.adobe.com/enterprise/using/projects-in-business-storage.html) para ver las tareas de administración correspondientes.
+Consulte [Aprovisionamiento de productos](product-provisioning.md), [Funciones de usuario y permisos](user-roles.md) y [Administrar proyectos en el almacenamiento empresarial](https://helpx.adobe.com/es/enterprise/using/projects-in-business-storage.html) para ver las tareas de administración correspondientes.
 
 En el cuadro de diálogo **[!UICONTROL Invitar a personas]**, compruebe el grupo y la función del proyecto seleccionados antes de enviar una invitación. Los siguientes ejemplos muestran una invitación de Editor y una invitación de Comentario.
 
