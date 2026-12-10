@@ -38,16 +38,16 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 386
+source-wordcount: '425'
 ht-degree: 0%
-
 ---
-
 # Adobe GenStudio for Performance Marketing Campaigns
 
 GenStudio for Performance Marketing [!DNL Campaigns] acelera el desarrollo y la implementación de iniciativas de marketing o _campañas_. Los componentes de [!DNL Campaigns] incluyen los recursos y las experiencias que se prestan a la creación, aprobación y administración por parte de los flujos de trabajo generados por IA de GenStudio for Performance Marketing, incluidas las imágenes y el texto compatibles con la marca.
+
+Si el control de acceso basado en proyectos está habilitado, [seleccione el proyecto deseado](/help/user-guide/work-with-projects.md) antes de trabajar con campañas con ámbito de proyecto y sus recursos. Durante la migración, pídale al administrador que compruebe las marcas, los productos, las personalidades y las experiencias vinculados de la campaña antes de reorganizarlos.
 
 El flujo de trabajo [!DNL Campaigns] proporciona:
 
@@ -55,7 +55,7 @@ El flujo de trabajo [!DNL Campaigns] proporciona:
 
 * Coordinación de todos los recursos y experiencias creados o importados en GenStudio for Performance Marketing
 
-* Vista centralizada de todas las campañas de su organización desde la vista de cronología [!DNL Campaigns]
+* Vista centralizada de las campañas disponibles desde la vista de cronología de [!DNL Campaigns]
 
 ## Casos de uso de campañas
 

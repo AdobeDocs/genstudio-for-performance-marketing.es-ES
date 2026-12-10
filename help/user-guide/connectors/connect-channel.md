@@ -40,14 +40,16 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 4d35c796d2968255c3e1f525215cfe71434f8e23
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: '275'
+source-wordcount: '333'
 ht-degree: 0%
 ---
 # Conectar una cuenta de medios de pago
 
 Una _cuenta de medios de pago_ se refiere a una cuenta en una plataforma de publicidad de terceros donde las empresas administran y ejecutan campañas de publicidad de pago. Estas cuentas se utilizan para promocionar productos, servicios o marcas a través de canales de pago, como plataformas de medios sociales y redes de visualización. Al conectar una cuenta de medios de pago a GenStudio for Performance Marketing, puedes optimizar el intercambio de datos, [supervisar el rendimiento de la campaña en Insights](/help/user-guide/insights/overview.md) y [entregar nuevas ubicaciones de anuncios con Activate](/help/user-guide/activation/overview.md).
+
+Si el control de acceso basado en proyectos está habilitado, compruebe el [proyecto activo](/help/user-guide/work-with-projects.md) y la cuenta conectada a la que va dirigido. Las cuentas conectadas se pueden asignar a uno o más proyectos o estar disponibles en [!DNL GenStudio for Performance Marketing]. Estas asignaciones se aplican tanto a Insights como a Activate. Ver [Asignar una cuenta conectada a los proyectos](/help/user-guide/work-with-projects.md#assign-a-connected-account-to-projects). Si la cuenta conectada esperada no está disponible, pídale al administrador que compruebe el acceso.
 
 ## Ingesta de datos
 
@@ -66,13 +68,13 @@ GenStudio for Performance Marketing retiene los datos de canal durante 13 meses.
 
 1. Haga clic en los puntos suspensivos **[!UICONTROL ... Más]** en la navegación inferior izquierda.
 
-1. Seleccione **[!UICONTROL Configuración]** con el icono de engranaje.
+1. Select **[!UICONTROL Settings]** con el icono de engranaje.
 
 1. En _[!UICONTROL Configuración]_, elija un tipo de conector en la sección _[!UICONTROL Conectores de datos]_ y haga clic en **[!UICONTROL Conectar]**.
 
    De manera opcional, si ya existen cuentas conectadas, puede hacer clic en _cuentas conectadas_ para ver una lista de nombres, detalles y estados de las cuentas.
 
-1. Seleccione el tipo de conector. Revise la página de directrices específicas del tipo de conector que ha seleccionado para los requisitos previos y para completar los pasos de conexión:
+1. Select el tipo de conector. Revise la página de directrices específicas del tipo de conector que ha seleccionado para los requisitos previos y para completar los pasos de conexión:
 
    - [Administrador de Google Campaign 360](google-cm360.md)
    - [LinkedIn](linkedin-ads.md)

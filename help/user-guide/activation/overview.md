@@ -27,9 +27,9 @@ level_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 17b2262615e10d82905ce7ebec65857e9a0b9f2a
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: '413'
+source-wordcount: '462'
 ht-degree: 0%
 ---
 # Activar Adobe GenStudio for Performance Marketing
@@ -40,6 +40,8 @@ En GenStudio for Performance Marketing [!DNL Activate] es donde se preparan y en
 
 Un administrador del sistema o editor de GenStudio debe conectar la cuenta de publicidad de cada canal de publicidad de pago para poder activar una experiencia de publicidad en ese canal.
 
+Si el control de acceso basado en proyectos está habilitado, confirme el proyecto de la experiencia y use una cuenta conectada asignada a ese proyecto o disponible en [!DNL GenStudio for Performance Marketing]. Las asignaciones de cuenta conectadas se aplican tanto a Insights como a Activate. Compruebe el acceso con su administrador si la cuenta conectada esperada no está disponible. Ver [Cuentas conectadas entre proyectos](/help/user-guide/work-with-projects.md#connected-accounts-across-projects).
+
 ## Activar funciones
 
 Use [!DNL Activate] para preparar experiencias publicitarias para sus canales de anuncios pagados de destinatario. [Activar experiencias de forma masiva](create-activation.md) en varios canales de publicidad pagada en una sola tabla de activación. A continuación, [administra tus activaciones](manage-activations.md) para ver el estado y los detalles de cada experiencia activada.
@@ -48,7 +50,7 @@ Use [!DNL Activate] para preparar experiencias publicitarias para sus canales de
 
 ### Activar experiencias aprobadas desde el contenido
 
-Seleccione una o más experiencias aprobadas y publicadas de [!DNL Content], o comience desde la página de aterrizaje [!DNL Activate]. A diferencia de las versiones anteriores de [!DNL Activate], una sola tabla de activación puede incluir experiencias para varios canales de publicidad de pago a la vez, organizados por formato de anuncio y canal.
+Select aprobó una o más experiencias publicadas de [!DNL Content], o bien comenzó desde la página de aterrizaje [!DNL Activate]. A diferencia de las versiones anteriores de [!DNL Activate], una sola tabla de activación puede incluir experiencias para varios canales de publicidad de pago a la vez, organizados por formato de anuncio y canal.
 
 >[!NOTE]
 >

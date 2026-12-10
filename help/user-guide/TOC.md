@@ -6,10 +6,10 @@ feature-set: GenStudio for Performance Marketing
 feature: Generative AI
 role: User
 nudge: true
-source-git-commit: 7863995df08681a8a427277121a5fbeca131c6a9
+source-git-commit: a582a293679d0f59f373cebcd045b4488c632344
 workflow-type: tm+mt
-source-wordcount: '319'
-ht-degree: 74%
+source-wordcount: '328'
+ht-degree: 72%
 ---
 
 # Guía de Adobe GenStudio for Performance Marketing {#user-guide}
@@ -22,6 +22,8 @@ ht-degree: 74%
   + [Aprovisionamiento de productos](product-provisioning.md)
   + [Configurar [!DNL Brand] permisos](configure-brand-permissions.md)
   + [Roles del usuario](user-roles.md)
+  + [Trabajar con proyectos](work-with-projects.md)
+  + [Migrar a control de acceso basado en proyectos](migrate-project-access-control.md)
   + [Mensajes efectivos](effective-prompts.md)
 + Asistentes de IA {#ai-assistants}
   + [Resumen de asistentes de IA](ai-assistants/overview.md)

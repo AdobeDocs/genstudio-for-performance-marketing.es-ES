@@ -1,6 +1,6 @@
 ---
-title: Descripción general de GenStudio for Performance Marketing [!DNL Create]
-description: Genere rápidamente contenido de alto rendimiento que no pertenezca a la marca con IA generativa en Adobe GenStudio for Performance Marketing [!DNL Create].
+title: Información general de GenStudio for Performance Marketing [!DNL Create]
+description: Genere rápidamente contenido de alto rendimiento y de marca con IA generativa en Adobe GenStudio for Performance Marketing [!DNL Create].
 level: Beginner
 feature: Create Canvas, Create Prompt, Generative AI, Variant Generation, Content Generation
 exl-id: ca5ee31c-d2c2-42fb-a6bf-05fd63fe86d2
@@ -49,20 +49,20 @@ topic_v2:
     internal-label: Accessibility
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8565bb7f27db5d641613d56e5767882dcaaf60ae
+source-git-commit: 7cc0712af8eb648d4981d1cc0030bc60038796e9
 workflow-type: tm+mt
-source-wordcount: 909
-ht-degree: 71%
-
+source-wordcount: '985'
+ht-degree: 60%
 ---
-
 # GenStudio for Performance Marketing [!DNL Create]
 
 GenStudio for Performance Marketing [!DNL Create] aprovecha el poder de Adobe GenAI para permitir que los especialistas en marketing y los equipos distribuidos creen experiencias de alto rendimiento y de marca.
 
+Si el control de acceso basado en proyectos está habilitado, [seleccione el proyecto](/help/user-guide/work-with-projects.md) antes de elegir recursos y generar contenido. Los borradores existentes en el lienzo de Adobe Express se conservan mediante la migración del almacenamiento. Los borradores existentes de experiencias creadas con plantillas de HTML no se conservan y ya no están disponibles después de la migración de almacenamiento. Para reanudar un borrador asignado en el lienzo de Adobe Express, utilice su proyecto asociado. Para un borrador retenido etiquetado como [!UICONTROL Sin asignar], consulte [Asignar un borrador existente a un proyecto](/help/user-guide/work-with-projects.md#assign-an-existing-draft-to-a-project).
+
 ![Crear página principal](/help/assets/create-home.png){width="600" zoomable="yes"}
 
-La página de inicio de [!DNL Create] está organizada en secciones de canal—_Medios de propiedad_, _Medios de pago_ y _Contenido_—y en una sección de _Recientes_ que muestra todos los borradores recientes y el contenido publicado. Cada sección de canal permite la creación de contenido para ese conjunto específico de canales. Por ejemplo, ve a la sección _Medios en propiedad_ para empezar a crear un correo electrónico o banner.
+La página de inicio de [!DNL Create] está organizada en secciones de canal—_Medios de propiedad_, _Medios de pago_ y _Contenido_— y una sección de _Recientes_ para borradores recientes y contenido publicado disponible para usted. Cada sección de canal permite la creación de contenido para ese conjunto específico de canales. Por ejemplo, ve a la sección _Medios en propiedad_ para empezar a crear un correo electrónico o banner.
 
 Con [!DNL Create], puede generar contenido para los siguientes canales:
 

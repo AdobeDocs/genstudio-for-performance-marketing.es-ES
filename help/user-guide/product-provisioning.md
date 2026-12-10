@@ -22,13 +22,11 @@ role_v2:
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: 621f137c2c71c8ab6188c438f877eb3b3e457beb
+source-git-commit: 4341ae8f03a44401315cc3935571ee46699db4c0
 workflow-type: tm+mt
-source-wordcount: 473
+source-wordcount: '595'
 ht-degree: 1%
-
 ---
-
 # Aprovisionar Adobe GenStudio for Performance Marketing
 
 Un administrador del sistema de Adobe realiza tareas de aprovisionamiento iniciales en [Adobe Admin Console](https://helpx.adobe.com/es/enterprise/using/admin-console.html#Overview). Desde Admin Console, un administrador del sistema de Adobe puede acceder al perfil de producto de GenStudio y asignar las licencias de producto disponibles a los usuarios.
@@ -55,7 +53,7 @@ Dentro de Admin Console, el perfil de producto define reglas y perfiles de usuar
 
 1. Vaya a la ficha _Productos_. Esta pestaña muestra todos los productos de Adobe que ha adquirido su organización.
 
-1. Seleccione **[!UICONTROL GenStudio]** de la lista de productos. La consola muestra el perfil de producto de GenStudio, que contiene información clave sobre las licencias de productos que ha adquirido su organización. También proporciona opciones para administrar estas licencias.
+1. Select **[!UICONTROL GenStudio]** de la lista de productos. La consola muestra el perfil de producto de GenStudio, que contiene información clave sobre las licencias de productos que ha adquirido su organización. También proporciona opciones para administrar estas licencias.
 
 Ya está listo para asignar licencias a usuarios (de aprovisionamiento) de GenStudio for Performance Marketing. Si ha iniciado sesión en la organización incorrecta, cambie a la organización correcta antes de intentar asignar derechos a los usuarios. Para cambiar tu organización, haz clic en el nombre de la organización en la esquina superior derecha y elige la organización **GenStudio**.
 
@@ -84,3 +82,13 @@ Puede agregar usuarios individualmente o importar información de la cuenta de v
 * [Administración de varios usuarios/carga masiva de CSV](https://helpx.adobe.com/es/enterprise/using/bulk-upload-users.html)
 
 Una vez que incorpore usuarios al GenStudio for Performance Marketing de su organización, un administrador del sistema de GenStudio puede [configurar las directrices de marca y medios de su organización](get-started.md).
+
+## Control de acceso basado en proyectos
+
+Para las organizaciones que realizan la transición al control de acceso basado en el proyecto, coordine la configuración del proyecto y las comprobaciones de acceso con el equipo de la cuenta de Adobe. El aprovisionamiento de productos es solo una parte de la preparación de su organización para el trabajo basado en proyectos.
+
+Consulte [Migrar al control de acceso basado en proyectos](migrate-project-access-control.md) para la preparación del administrador y [Trabajar con proyectos](work-with-projects.md) para la selección diaria de proyectos. Continúe utilizando los perfiles de producto estándar descritos anteriormente.
+
+Al revisar un grupo de usuarios en Admin Console, use **[!UICONTROL Perfiles de productos asignados]** para comprobar su asignación de perfiles. Este ejemplo muestra un perfil de producto de los colaboradores asignado al grupo de colaboradores del proyecto A. Un nombre de grupo no puede sustituir a la comprobación de sus asignaciones reales.
+
+![Ficha de perfiles de producto asignados a colaboradores del proyecto A que muestran el perfil de colaboradores de Adobe GenStudio](/help/assets/project-access-group-product-profile.png){width="700" zoomable="yes"}
