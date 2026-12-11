@@ -1,14 +1,6 @@
 ---
 name: polish-release-notes
-description: ""
-notes: refines only newly added
-source-git-commit: ee2875f35035e23e2577adbde5f408702b77d233
-workflow-type: tm+mt
-source-wordcount: '630'
-ht-degree: 0%
-
----
-
+description: 'Pase de pulido editorial para las notas de la versión de Adobe GenStudio for Performance Marketing: refina solo las subsecciones ### recién agregadas bajo el bloque actual ## AAAA.MM {#latest} en help/user-guide/release-notes.md. Tono de redactor (beneficio-adelante, enérgico pero preciso), 2-3 oraciones por párrafo, sin procedimientos. Conserva los códigos abreviados y los vínculos de documentación de ExL.'---
 
 # Notas de la versión de GenStudio en polaco
 
@@ -48,36 +40,41 @@ Mantener diferencias **mínimas**: solo saltos de párrafo y redacción, sin ref
 
 ## Eliminar durante el pulido (programación de versiones)
 
-Drafts sometimes include **italicized** lines (`_…_` or `*…*`) about **availability**—for example limited release, Summit timing, GA, broader rollout, or Beta **windows**. That language belongs in **release management**, not in polished customer-facing notes for this page.
+Los borradores a veces incluyen **líneas en cursiva** (`_…_` o `*…*`) acerca de **disponibilidad**; por ejemplo, versión limitada, tiempo de cumbre, GA, despliegue más amplio o **windows** de Beta. Ese idioma pertenece a **release management**, no a las notas pulidas de cara al cliente para esta página.
 
-- **Remove entirely** those **italic** lines or **trailing italic clauses** when their **primary purpose** is scheduling or rollout status (including **GA**, **limited release**, **Summit**, or similar).
-- **Do not** strip ordinary (non-italic) sentences that describe product behavior—only scheduling copy that was set in **italics** as a disclaimer.
-- **Keep** the **[!BADGE Beta]** block when the feature is Beta; the badge is the supported pattern for Beta, not a separate italic scheduling line.
-- After removal, **tighten surrounding prose** if a paragraph now starts or ends awkwardly; do not replace removed italics with new scheduling sentences unless the user explicitly asks.
+- **Elimine por completo** esas **líneas en cursiva** o **cláusulas en cursiva finales** cuando su **propósito principal** sea la programación o el estado de despliegue (incluido **GA**, **versión limitada**, **Summit** o similar).
+- **No** elimine frases normales (que no sean en cursiva) que describan el comportamiento del producto, solo la copia de programación que se estableció en **cursiva** como una exención de responsabilidad.
+- **Conservar** el bloque **[!BADGE Beta]** cuando la característica es Beta; el distintivo es el patrón compatible con Beta, no una línea de programación en cursiva independiente.
+- Después de la eliminación, **apriete la prosa que lo rodea** si un párrafo comienza o termina ahora de forma extraña; no reemplace las cursivas eliminadas por frases de horario nuevas a menos que el usuario se lo pida explícitamente.
 
-## Preserve (do not strip or rewrite structurally)
+## Conservar (no eliminar ni reescribir estructuralmente)
 
-- `[!DNL …]`, `[!UICONTROL …]`, `[!BADGE …]`, and other ExL shortcodes.
-- Existing **relative** documentation links and anchor patterns: `[phrase](/help/...)` on meaningful anchor text.
-- Beta badge blocks exactly as used in [generate-release-notes examples](../generate-release-notes/examples.md).
+- `[!DNL …]`, `[!UICONTROL …]`, `[!BADGE …]` y otros códigos abreviados de ExL.
+- Vínculos de documentación y patrones de anclaje **relativos** existentes: `[phrase](/help/...)` en texto de anclaje significativo.
+- Los bloques de distintivo de Beta son exactamente los mismos que se usan en [generate-release-notes example](../generate-release-notes/examples.md).
 
-## Workflow checklist
+## Lista de comprobación de flujo
 
-1. [ ] Confirm **which** `###` under `## … {#latest}` are in scope (new this round).
-2. [ ] For each in-scope `###`, tighten copy per [Voice and tone](#voice-and-tone) and [Paragraph rules](#paragraph-rules).
-3. [ ] Remove or shorten any **how-to** instructions; keep **user outcomes**.
-4. [ ] Strip **italic (or italic-styled) scheduling and availability** lines per [Remove during polish (release scheduling)](#remove-during-polish-release-scheduling).
-5. [ ] Verify links and shortcodes still valid; run a quick scan for internal IDs or banned patterns per [Quality checks](#quality-checks).
+1. [ ] Confirmar **qué** `###` bajo `## … {#latest}` están en el ámbito (nuevo en esta ronda).
+2. [ ] Para cada `###` en el ámbito, ajuste la copia según [voz y tono](#voice-and-tone) y [reglas de párrafo](#paragraph-rules).
+3. [ ] Eliminar o acortar cualquier instrucción de **procedimientos**; conservar **resultados de usuario**.
+4. [ ] Elimina **la programación y disponibilidad en cursiva (o en cursiva)** líneas por [Quitar durante el pulido (programación de versiones)](#remove-during-polish-release-scheduling).
+5. [ ] Verifique que los vínculos y los códigos abreviados sigan siendo válidos; realice un análisis rápido de los identificadores internos o los patrones prohibidos según [comprobaciones de calidad](#quality-checks).
 
-## Quality checks
+## Comprobaciones de calidad
 
-- [ ] Only the agreed **new** `###` blocks under `{#latest}` changed; archives and older months untouched.
-- [ ] No new Jira-style IDs, internal wiki URLs, or “see ticket” language.
-- [ ] No **scheduling-only** italic disclaimers (GA, limited release, Summit rollout, etc.) remain in polished `{#latest}` subsections—those were removed per [Remove during polish (release scheduling)](#remove-during-polish-release-scheduling); Beta badge blocks are fine where applicable.
-- [ ] Paragraphs are **2–3 sentences** each (max three sentences per paragraph).
-- [ ] Copy stays **factual** and aligned with the described capability.
+- [ ] Solo cambiaron los **nuevos** `###` bloques acordados menores de `{#latest}`; no se tocaron los archivos ni los meses anteriores.
+- [ ] No hay ID nuevos de estilo Jira, URL de wiki internas ni idioma de &quot;ver ticket&quot;.
+- [ ] Sin **exenciones de responsabilidad solo de programación** en cursiva (GA, versión limitada, despliegue de Summit, etc.) permanecer en `{#latest}` subsecciones pulidas, que se eliminaron por [Quitar durante el pulido (programación de versiones)](#remove-during-polish-release-scheduling); los bloques de distintivos de Beta funcionan bien cuando corresponde.
+- [ ] párrafos son **2-3 frases** cada una (máximo tres frases por párrafo).
+- [ ] La copia permanece **objetiva** y alineada con la capacidad descrita.
 
 ## Recursos adicionales
 
-- [examples.md](examples.md) — before/after patterns.
-- [generate-release-notes](../generate-release-notes/SKILL.md) — drafting, archival, Beta badges, linking.
+- [samples.md](examples.md) — patrones antes/después.
+- [generate-release-notes](../generate-release-notes/SKILL.md): redacción, archivado, distintivos de Beta y vinculación.
+source-git-commit: ee2875f35035e23e2577adbde5f408702b77d233
+workflow-type: tm+mt
+source-wordcount: 680
+ht-degree: 0%
+---

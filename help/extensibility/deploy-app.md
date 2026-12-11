@@ -128,7 +128,7 @@ Cuando haya errores, puede utilizar la extensión para actualizar la copia de ex
 
 ### Buscar extensiones DAM
 
-Las extensiones de administración de activos digitales (DAM) se encuentran al seleccionar contenido en la **sección de parámetros** de una plantilla. Consulte la parte inferior del menú desplegable **Seleccionar ubicación** para ver los complementos.
+Las extensiones de administración de activos digitales (DAM) se encuentran al seleccionar contenido en la **sección de parámetros** de una plantilla. Consulte la parte inferior del menú desplegable **Ubicación de Select** para ver los complementos.
 
 ![Extensiones DAM](./dam-ext.png){width="600" zoomable="yes"}
 
@@ -158,8 +158,8 @@ La extensión de fragmento de contenido de [!DNL GenStudio for Performance Marke
 1. En el lienzo, haga clic en un campo de texto editable de una variante de correo electrónico generada.
 1. Haga clic en **[!UICONTROL Intercambiar]**.
    ![Intercambiar texto](./subject-line-swap.png){width="400" zoomable="yes"}
-1. Seleccione el repositorio de terceros. Su organización controla qué repositorios aparecen y cómo se comporta la interfaz de usuario del repositorio.
-1. Seleccione la notificación que desee utilizar como texto de reemplazo para el campo.
+1. Select es su repositorio de terceros. Su organización controla qué repositorios aparecen y cómo se comporta la interfaz de usuario del repositorio.
+1. Select utiliza la notificación que desea utilizar como texto de reemplazo para el campo.
 
 Si está satisfecho con el complemento, está listo para distribuirlo sin el parámetro `query`.
 
