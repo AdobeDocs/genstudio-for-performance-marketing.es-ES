@@ -67,7 +67,7 @@ Content creators and marketers can produce brand-consistent email experiences in
 
 ## Correos electrónicos de varias secciones
 
-Las experiencias de correo electrónico pueden tener varias secciones, lo que permite una personalización completa para alinearse con la marca y los objetivos. [Seleccione [!DNL Products] y recursos visuales para cada sección](/help/user-guide/create/create-email-experience.md#add-parameters) y use [mensajes estructurados](/help/user-guide/effective-prompts.md#structured-prompts) para crear contenido único. Cada sección admite un recurso visual.
+Las experiencias de correo electrónico pueden tener varias secciones, lo que permite una personalización completa para alinearse con la marca y los objetivos. [Select [!DNL Products] y recursos visuales para cada sección](/help/user-guide/create/create-email-experience.md#add-parameters) y use [mensajes estructurados](/help/user-guide/effective-prompts.md#structured-prompts) para crear contenido único. Cada sección admite un recurso visual.
 
 Consulte [personalización de plantillas con secciones](/help/user-guide/templates/customize-template.md#sections-or-groups) para obtener información sobre cómo crear una plantilla de varias secciones.
 

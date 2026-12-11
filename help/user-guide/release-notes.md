@@ -131,7 +131,7 @@ La activación cierra el bucle sin transferencia manual: inserte Shorts en campa
 
 ### Activación de vídeo CM360
 
-Los anuncios de visualización de vídeo creados en [!DNL GenStudio for Performance Marketing] ya no se detienen en la puerta de activación de CM360. Seleccione las experiencias de vídeo controladas del canal de visualización, previsualícelas en el flujo de trabajo de activación y [publique los elementos creativos directamente en Google Campaign Manager 360](/help/user-guide/activation/activate-cm360-ad.md) junto con los formatos de imagen y HTML5.
+Los anuncios de visualización de vídeo creados en [!DNL GenStudio for Performance Marketing] ya no se detienen en la puerta de activación de CM360. Las experiencias de vídeo gobernadas por Select desde el canal de visualización, previsualizarlas en el flujo de trabajo de activación y [publicar los elementos creativos directamente en Google Campaign Manager 360](/help/user-guide/activation/activate-cm360-ad.md) junto con los formatos de imagen y HTML5.
 
 ### Campañas de promoción de aplicaciones Meta en [!DNL Activate]
 
@@ -191,7 +191,7 @@ La inteligencia artificial aplicada a la conversación es una nueva superficie d
 
 ### Recomendaciones según el contexto en [!DNL Create]
 
-En el [flujo de trabajo de creación](/help/user-guide/create/overview.md), **[!UICONTROL Seleccionar del contenido]** ahora se abre con la ordenación **[!UICONTROL Relevancia]**, por lo que la cuadrícula refleja [!DNL Brands], [!DNL Products], [!DNL Personas] e idiomas en el cajón de mensajes.
+En el [flujo de trabajo de creación](/help/user-guide/create/overview.md), **[!UICONTROL Select a partir del contenido]** ahora se abre con la ordenación **[!UICONTROL Relevancia]**, por lo que la cuadrícula refleja [!DNL Brands], [!DNL Products], [!DNL Personas] e idiomas en el cajón de mensajes.
 
 O si la actualización debería llevar a un ajuste contextual, cambie a **[!UICONTROL Añadidos recientemente]**.
 
@@ -497,7 +497,7 @@ Junto con el contenido de la imagen, ahora puedes agregar videos a los anuncios 
 
 * Ahora puede [crear un nuevo conjunto de anuncios](/help/user-guide/activation/activate-meta-ad.md#create-a-new-ad-set) durante la configuración de la plataforma clonando un conjunto de anuncios existente durante la configuración de la plataforma. Los conjuntos de anuncios de Meta definen el momento, los detalles de canal y la audiencia de un anuncio específico. Una campaña de Meta puede contener varios conjuntos de anuncios, pero un conjunto de anuncios está asociado exclusivamente a una campaña.
 
-* Ahora puede exportar los detalles de la campaña para que sean accesibles externamente como informes de campaña en Word o PDF. Seleccione una campaña y haga clic en **[!UICONTROL Exportar]** (esquina superior derecha).
+* Ahora puede exportar los detalles de la campaña para que sean accesibles externamente como informes de campaña en Word o PDF. Select una campaña y luego haz clic en **[!UICONTROL Exportar]** (esquina superior derecha).
 
 +++
 
@@ -516,7 +516,7 @@ Junto con el contenido de la imagen, ahora puedes agregar videos a los anuncios 
 
 ### Correcciones y mejoras
 
-* Nuevas opciones de filtro para las plantillas Ahora puedes refinar tu lista de _[!UICONTROL Seleccionar plantillas]_ en [!DNL Create] y en _[!UICONTROL Contenido]_ > _[!UICONTROL Plantillas]_. Ver [plantillas de búsqueda](/help/user-guide/templates/use-templates.md#search-templates). Asegúrese de que las plantillas estén etiquetadas correctamente con los metadatos para que se puedan detectar a través de estos filtros.
+* Nuevas opciones de filtro para las plantillas Ahora puedes refinar tu lista de _[!UICONTROL plantillas de Select]_ en [!DNL Create] y en _[!UICONTROL Contenido]_ > _[!UICONTROL Plantillas]_. Ver [plantillas de búsqueda](/help/user-guide/templates/use-templates.md#search-templates). Asegúrese de que las plantillas estén etiquetadas correctamente con los metadatos para que se puedan detectar a través de estos filtros.
 * Funcionalidad habilitada para [ver y seleccionar capas individuales](/help/user-guide/create/manage-variants.md#view-layers) (campos de texto editables o imágenes editables) de una experiencia para resaltarlas en revisiones, como la regeneración de contenido o el recorte de imágenes.
 * Se ha agregado un [nuevo campo de plantilla](/help/user-guide/templates/use-templates.md#template-elements), `sub-headline`, para texto adicional en las experiencias a fin de atraer la atención de la audiencia y resaltar los mensajes de marketing.
 * Se agregó compatibilidad con [publicar experiencias de anuncios](/help/user-guide/activation/overview.md) de GenStudio for Performance Marketing en Google Campaign Manager 360. Activate admite vistas previas de anuncios detalladas de Google Campaign Manager 360 antes de publicarlas en un anunciante de Campaign Manager 360. Los anuncios publicados mediante Activate se incorporan automáticamente a Insights una vez en directo, lo que permite a los usuarios rastrear el rendimiento de los anuncios e informar sobre él.
@@ -724,7 +724,7 @@ Esta versión incluye mejoras en la localización en toda la interfaz de usuario
 
 * Todas las cadenas de la ventana emergente [!DNL Content] _Cargar recurso_ se han localizado correctamente. <!-- GS-6872 6770 -->
 * Todas las informaciones de herramientas del campo [!DNL Content] _Assets_ vista **[!UICONTROL Buscar]** están localizadas. <!-- GS-6879 -->
-* Al reemplazar una imagen existente en una variante de correo electrónico en el lienzo [!DNL Create], la vista _Seleccionar del contenido_ ahora está localizada. <!-- GS-6906 -->
+* Al reemplazar una imagen existente en una variante de correo electrónico en el lienzo [!DNL Create], la vista _Select from Content_ ahora está localizada. <!-- GS-6906 -->
 
 +++
 
